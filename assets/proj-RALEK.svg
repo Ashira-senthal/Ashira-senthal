@@ -1,0 +1,341 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="172" viewBox="0 0 430 172">
+<style>text{font-family:"JetBrains Mono","SFMono-Regular",Menlo,Consolas,"DejaVu Sans Mono","Liberation Mono",monospace;white-space:pre;fill:#d8cfc0}.b{animation:b 1.1s step-end infinite}@keyframes b{50%{opacity:0}}.f0{opacity:0;animation:f0 6.0s step-end infinite}@keyframes f0{0%{opacity:1}3.1250%{opacity:0}100%{opacity:0}}</style>
+<rect width="430" height="172" rx="8" fill="#14120f"/>
+<path d="M0 8a8 8 0 0 1 8-8h414a8 8 0 0 1 8 8v20H0z" fill="#1b1814"/>
+<line x1="0" y1="28.5" x2="430" y2="28.5" stroke="#3a352e"/>
+<circle cx="16" cy="14" r="4.5" fill="#3a352e"/>
+<circle cx="32" cy="14" r="4.5" fill="#7d7566"/>
+<circle cx="48" cy="14" r="4.5" fill="#b8956a"/>
+<text x="215.0" y="18.5" font-size="11" text-anchor="middle" fill="#7d7566">~/projects/RALEK</text>
+<rect x=".5" y=".5" width="429" height="171" rx="8" fill="none" stroke="#3a352e"/>
+<ellipse cx="76" cy="100" rx="54.0" ry="15.1" transform="rotate(-14 76 100)" fill="none" stroke="#2a2621" stroke-dasharray="1 5"/>
+<g transform="rotate(-14 76 100)"><text font-size="9" text-anchor="middle" dy="3" style="fill:#b8956a">-o-<animateMotion dur="4.6s" begin="-1.70s" repeatCount="indefinite" path="M130.0,100.0A54.0,15.1 0 0 1 22.0,100.0A54.0,15.1 0 0 1 130.0,100.0"/><animate attributeName="opacity" values="0;1" keyTimes="0;0.5" calcMode="discrete" dur="4.6s" begin="-1.70s" repeatCount="indefinite"/></text></g>
+<ellipse cx="76" cy="99.6" rx="35.2" ry="35.2" fill="#14120f"/>
+<g class="f0" style="animation-delay:0.000s">
+<text x="54.4" y="74.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">*****+=-:</text>
+<text x="44.8" y="82.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-+++++==-;:,.</text>
+<text x="44.8" y="90.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-------;;::,.-===-</text>
+<text x="40.0" y="98.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-=====---;;:,.. -=</text>
+<text x="25.6" y="106.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">=- =+++++==--;:-=-</text>
+<text x="20.8" y="114.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-===----===--;:,..</text>
+<text x="44.8" y="122.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">,;;;;;::,....</text>
+<text x="54.4" y="130.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">.........</text>
+</g>
+<g class="f0" style="animation-delay:0.188s">
+<text x="54.4" y="74.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">*****+=-:</text>
+<text x="44.8" y="82.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-+++++==-;:,.</text>
+<text x="44.8" y="90.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-------;;::,.-===-</text>
+<text x="40.0" y="98.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-=====---;;:,.. -=</text>
+<text x="25.6" y="106.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">=- =+++++==--;:-=-</text>
+<text x="20.8" y="114.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-===----===--;:,..</text>
+<text x="44.8" y="122.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">,;;;;;::,....</text>
+<text x="54.4" y="130.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">.........</text>
+</g>
+<g class="f0" style="animation-delay:0.375s">
+<text x="54.4" y="74.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">*****+=-:</text>
+<text x="44.8" y="82.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-+++++==-;:,.</text>
+<text x="44.8" y="90.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-------;;::,.-===-</text>
+<text x="40.0" y="98.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-=====---;;:,.. -=</text>
+<text x="25.6" y="106.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">=- =+++++==--;:-=-</text>
+<text x="20.8" y="114.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-===----===--;;,..</text>
+<text x="44.8" y="122.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">,;;;;;::,....</text>
+<text x="54.4" y="130.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">.........</text>
+</g>
+<g class="f0" style="animation-delay:0.562s">
+<text x="54.4" y="74.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">*****+=-:</text>
+<text x="44.8" y="82.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-+++++==-;:,.</text>
+<text x="44.8" y="90.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-------;;::,.-===-</text>
+<text x="40.0" y="98.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-=====---;;:,.. -=</text>
+<text x="25.6" y="106.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">=- =+++++===--:-=-</text>
+<text x="20.8" y="114.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-===----===---;,..</text>
+<text x="44.8" y="122.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">,;;;;;::,....</text>
+<text x="54.4" y="130.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">.........</text>
+</g>
+<g class="f0" style="animation-delay:0.750s">
+<text x="54.4" y="74.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">*****+=-:</text>
+<text x="44.8" y="82.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-+++++==-;:,.</text>
+<text x="44.8" y="90.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-------;;::,.-===-</text>
+<text x="40.0" y="98.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-=====---;;:,.. -=</text>
+<text x="25.6" y="106.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">=- =+++++++==;:-=-</text>
+<text x="20.8" y="114.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-===----===-=-:,..</text>
+<text x="44.8" y="122.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">,;;;;;::,....</text>
+<text x="54.4" y="130.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">.........</text>
+</g>
+<g class="f0" style="animation-delay:0.938s">
+<text x="54.4" y="74.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">*****+=-:</text>
+<text x="44.8" y="82.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-+++++==-;:,.</text>
+<text x="44.8" y="90.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-------;;::,.-===-</text>
+<text x="40.0" y="98.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-======--;;:,.. -=</text>
+<text x="25.6" y="106.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">=- =+++++++=-;:-=-</text>
+<text x="20.8" y="114.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-===----===-=;:,..</text>
+<text x="44.8" y="122.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">,;;;;;;:,....</text>
+<text x="54.4" y="130.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">.........</text>
+</g>
+<g class="f0" style="animation-delay:1.125s">
+<text x="54.4" y="74.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">*****+=-:</text>
+<text x="44.8" y="82.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-+++++==-;:,.</text>
+<text x="44.8" y="90.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-------;;::,.-===-</text>
+<text x="40.0" y="98.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-======--;;:,.. -=</text>
+<text x="25.6" y="106.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">=- =+++***+=-;:-=-</text>
+<text x="20.8" y="114.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-===----===--;:,..</text>
+<text x="44.8" y="122.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">,;;;;;::,....</text>
+<text x="54.4" y="130.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">.........</text>
+</g>
+<g class="f0" style="animation-delay:1.312s">
+<text x="54.4" y="74.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">*****+=-:</text>
+<text x="44.8" y="82.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-+++++==-;:,.</text>
+<text x="44.8" y="90.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-------;;::,.-===-</text>
+<text x="40.0" y="98.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-=====---;;:,.. -=</text>
+<text x="25.6" y="106.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">=- =++***+=--;:-=-</text>
+<text x="20.8" y="114.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-===----===--;:,..</text>
+<text x="44.8" y="122.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">,;;-;;::,....</text>
+<text x="54.4" y="130.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">..,......</text>
+</g>
+<g class="f0" style="animation-delay:1.500s">
+<text x="54.4" y="74.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">*****+=-:</text>
+<text x="44.8" y="82.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-+++++==-;:,.</text>
+<text x="44.8" y="90.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-------;;::,.-===-</text>
+<text x="40.0" y="98.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-=====---;;:,.. -=</text>
+<text x="25.6" y="106.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">=- =+*#*++=--;:-=-</text>
+<text x="20.8" y="114.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-===----===--;:,..</text>
+<text x="44.8" y="122.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">,;;-;;::,....</text>
+<text x="54.4" y="130.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">..,......</text>
+</g>
+<g class="f0" style="animation-delay:1.688s">
+<text x="54.4" y="74.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">*****+=-:</text>
+<text x="44.8" y="82.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-+++++==-;:,.</text>
+<text x="44.8" y="90.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-------;;::,.-===-</text>
+<text x="40.0" y="98.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-=====---;;:,.. -=</text>
+<text x="25.6" y="106.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">=- =+**++==--;:-=-</text>
+<text x="20.8" y="114.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-===----===--;:,..</text>
+<text x="44.8" y="122.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">,;-;;;::,....</text>
+<text x="54.4" y="130.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">.........</text>
+</g>
+<g class="f0" style="animation-delay:1.875s">
+<text x="54.4" y="74.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">*****+=-:</text>
+<text x="44.8" y="82.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-+++++==-;:,.</text>
+<text x="44.8" y="90.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-------;;::,.-===-</text>
+<text x="40.0" y="98.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-=====---;;:,.. -=</text>
+<text x="25.6" y="106.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">=- =**+++==--;:-=-</text>
+<text x="20.8" y="114.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-===----===--;:,..</text>
+<text x="44.8" y="122.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">,;;;;;::,....</text>
+<text x="54.4" y="130.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">.........</text>
+</g>
+<g class="f0" style="animation-delay:2.062s">
+<text x="54.4" y="74.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">*****+=-:</text>
+<text x="44.8" y="82.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-+++++==-;:,.</text>
+<text x="44.8" y="90.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-------;;::,.-===-</text>
+<text x="40.0" y="98.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-=====---;;:,.. -=</text>
+<text x="25.6" y="106.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">=- =+++++==--;:-=-</text>
+<text x="20.8" y="114.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-===----===--;:,..</text>
+<text x="44.8" y="122.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">,;;;;;::,....</text>
+<text x="54.4" y="130.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">.........</text>
+</g>
+<g class="f0" style="animation-delay:2.250s">
+<text x="54.4" y="74.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">*****+=-:</text>
+<text x="44.8" y="82.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-+++++==-;:,.</text>
+<text x="44.8" y="90.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-------;;::,.-===-</text>
+<text x="40.0" y="98.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-=====---;;:,.. -=</text>
+<text x="25.6" y="106.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">=- ++++++==--;:-=-</text>
+<text x="20.8" y="114.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-===----===--;:,..</text>
+<text x="44.8" y="122.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">,;;;;;::,....</text>
+<text x="54.4" y="130.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">.........</text>
+</g>
+<g class="f0" style="animation-delay:2.438s">
+<text x="54.4" y="74.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">*****+=-:</text>
+<text x="44.8" y="82.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-+++++==-;:,.</text>
+<text x="44.8" y="90.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-------;;::,.-===-</text>
+<text x="40.0" y="98.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-=====---;;:,.. -=</text>
+<text x="25.6" y="106.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">=- =+++++==--;:-=-</text>
+<text x="20.8" y="114.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-===----===--;:,..</text>
+<text x="44.8" y="122.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">,;;;;;::,....</text>
+<text x="54.4" y="130.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">.........</text>
+</g>
+<g class="f0" style="animation-delay:2.625s">
+<text x="54.4" y="74.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">*****+=-:</text>
+<text x="44.8" y="82.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-+++++==-;:,.</text>
+<text x="44.8" y="90.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-------;;::,.-===-</text>
+<text x="40.0" y="98.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-=====---;;:,.. -=</text>
+<text x="25.6" y="106.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">=- =+++++==--;:-=-</text>
+<text x="20.8" y="114.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-===----===--;:,..</text>
+<text x="44.8" y="122.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">,;;;;;::,....</text>
+<text x="54.4" y="130.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">.........</text>
+</g>
+<g class="f0" style="animation-delay:2.812s">
+<text x="54.4" y="74.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">*****+=-:</text>
+<text x="44.8" y="82.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-+++++==-;:,.</text>
+<text x="44.8" y="90.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-------;;::,.-===-</text>
+<text x="40.0" y="98.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-=====---;;:,.. -=</text>
+<text x="25.6" y="106.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">=- =+++++==--;:-=-</text>
+<text x="20.8" y="114.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-===----===--;:,..</text>
+<text x="44.8" y="122.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">,;;;;;::,....</text>
+<text x="54.4" y="130.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">.........</text>
+</g>
+<g class="f0" style="animation-delay:3.000s">
+<text x="54.4" y="74.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">*****+=-:</text>
+<text x="44.8" y="82.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-+++++==-;:,.</text>
+<text x="44.8" y="90.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-------;;::,.-===-</text>
+<text x="40.0" y="98.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-=====---;;:,.. -=</text>
+<text x="25.6" y="106.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">=- =+++++==--;:-=-</text>
+<text x="20.8" y="114.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-===----===--;:,..</text>
+<text x="44.8" y="122.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">,;;;;;::,....</text>
+<text x="54.4" y="130.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">.........</text>
+</g>
+<g class="f0" style="animation-delay:3.188s">
+<text x="54.4" y="74.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">*****+=-:</text>
+<text x="44.8" y="82.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-+++++==-;:,.</text>
+<text x="44.8" y="90.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-------;;::,.-===-</text>
+<text x="40.0" y="98.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-=====---;;:,.. -=</text>
+<text x="25.6" y="106.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">=- =+++++==--;:-=-</text>
+<text x="20.8" y="114.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-===----===--;:,..</text>
+<text x="44.8" y="122.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">,;;;;;::,....</text>
+<text x="54.4" y="130.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">.........</text>
+</g>
+<g class="f0" style="animation-delay:3.375s">
+<text x="54.4" y="74.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">*****+=-:</text>
+<text x="44.8" y="82.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-+++++==-;:,.</text>
+<text x="44.8" y="90.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-------;;::,.-===-</text>
+<text x="40.0" y="98.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-=====---;;:,.. -=</text>
+<text x="25.6" y="106.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">=- =+++++==--;:-=-</text>
+<text x="20.8" y="114.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-===----===--;:,..</text>
+<text x="44.8" y="122.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">,;;;;;::,....</text>
+<text x="54.4" y="130.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">.........</text>
+</g>
+<g class="f0" style="animation-delay:3.562s">
+<text x="54.4" y="74.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">*****+=-:</text>
+<text x="44.8" y="82.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-+++++==-;:,.</text>
+<text x="44.8" y="90.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-------;;::,.-===-</text>
+<text x="40.0" y="98.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-=====---;;:,.. -=</text>
+<text x="25.6" y="106.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">=- =+++++==--;:-=-</text>
+<text x="20.8" y="114.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-===----===--;:,..</text>
+<text x="44.8" y="122.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">,;;;;;::,....</text>
+<text x="54.4" y="130.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">.........</text>
+</g>
+<g class="f0" style="animation-delay:3.750s">
+<text x="54.4" y="74.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">*****+=-:</text>
+<text x="44.8" y="82.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-+++++==-;:,.</text>
+<text x="44.8" y="90.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-------;;::,.-===-</text>
+<text x="40.0" y="98.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-=====---;;:,.. -=</text>
+<text x="25.6" y="106.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">=- =+++++==--;:-=-</text>
+<text x="20.8" y="114.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-===----===--;:,..</text>
+<text x="44.8" y="122.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">,;;;;;::,....</text>
+<text x="54.4" y="130.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">.........</text>
+</g>
+<g class="f0" style="animation-delay:3.938s">
+<text x="54.4" y="74.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">*****+=-:</text>
+<text x="44.8" y="82.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-+++++==-;:,.</text>
+<text x="44.8" y="90.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-------;;::,.-===-</text>
+<text x="40.0" y="98.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-=====---;;:,.. -=</text>
+<text x="25.6" y="106.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">=- =+++++==--;:-=-</text>
+<text x="20.8" y="114.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-===----===--;:,..</text>
+<text x="44.8" y="122.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">,;;;;;::,....</text>
+<text x="54.4" y="130.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">.........</text>
+</g>
+<g class="f0" style="animation-delay:4.125s">
+<text x="54.4" y="74.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">*****+=-:</text>
+<text x="44.8" y="82.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-+++++==-;:,.</text>
+<text x="44.8" y="90.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-------;;::,.-===-</text>
+<text x="40.0" y="98.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-=====---;;:,.. -=</text>
+<text x="25.6" y="106.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">=- =+++++==--;:-=-</text>
+<text x="20.8" y="114.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-===----===--;:,..</text>
+<text x="44.8" y="122.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">,;;;;;::,....</text>
+<text x="54.4" y="130.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">.........</text>
+</g>
+<g class="f0" style="animation-delay:4.312s">
+<text x="54.4" y="74.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">*****+=-:</text>
+<text x="44.8" y="82.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-+++++==-;:,.</text>
+<text x="44.8" y="90.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-------;;::,.-===-</text>
+<text x="40.0" y="98.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-=====---;;:,.. -=</text>
+<text x="25.6" y="106.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">=- =+++++==--;:-=-</text>
+<text x="20.8" y="114.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-===----===--;:,..</text>
+<text x="44.8" y="122.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">,;;;;;::,....</text>
+<text x="54.4" y="130.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">.........</text>
+</g>
+<g class="f0" style="animation-delay:4.500s">
+<text x="54.4" y="74.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">*****+=-:</text>
+<text x="44.8" y="82.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-+++++==-;:,.</text>
+<text x="44.8" y="90.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-------;;::,.-===-</text>
+<text x="40.0" y="98.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-=====---;;:,.. -=</text>
+<text x="25.6" y="106.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">=- =+++++==--;:-=-</text>
+<text x="20.8" y="114.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-===----===--;:,..</text>
+<text x="44.8" y="122.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">,;;;;;::,....</text>
+<text x="54.4" y="130.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">.........</text>
+</g>
+<g class="f0" style="animation-delay:4.688s">
+<text x="54.4" y="74.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">*****+=-:</text>
+<text x="44.8" y="82.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-+++++==-;:,.</text>
+<text x="44.8" y="90.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-------;;::,.-===-</text>
+<text x="40.0" y="98.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-=====---;;:,.. -=</text>
+<text x="25.6" y="106.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">=- =+++++==--;:-=-</text>
+<text x="20.8" y="114.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-===----===--;:,..</text>
+<text x="44.8" y="122.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">,;;;;;::,....</text>
+<text x="54.4" y="130.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">.........</text>
+</g>
+<g class="f0" style="animation-delay:4.875s">
+<text x="54.4" y="74.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">*****+=-:</text>
+<text x="44.8" y="82.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-+++++==-;:,.</text>
+<text x="44.8" y="90.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-------;;::,.-===-</text>
+<text x="40.0" y="98.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-=====---;;:,.. -=</text>
+<text x="25.6" y="106.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">=- =+++++==--;:-=-</text>
+<text x="20.8" y="114.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-===----===--;:,..</text>
+<text x="44.8" y="122.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">,;;;;;::,....</text>
+<text x="54.4" y="130.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">.........</text>
+</g>
+<g class="f0" style="animation-delay:5.062s">
+<text x="54.4" y="74.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">*****+=-:</text>
+<text x="44.8" y="82.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-+++++==-;:,.</text>
+<text x="44.8" y="90.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-------;;::,.-===-</text>
+<text x="40.0" y="98.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-=====---;;:,.. -=</text>
+<text x="25.6" y="106.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">=- =+++++==--;:-=-</text>
+<text x="20.8" y="114.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-===----===--;:,..</text>
+<text x="44.8" y="122.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">,;;;;;::,....</text>
+<text x="54.4" y="130.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">.........</text>
+</g>
+<g class="f0" style="animation-delay:5.250s">
+<text x="54.4" y="74.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">*****+=-:</text>
+<text x="44.8" y="82.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-+++++==-;:,.</text>
+<text x="44.8" y="90.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-------;;::,.-===-</text>
+<text x="40.0" y="98.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-=====---;;:,.. -=</text>
+<text x="25.6" y="106.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">=- =+++++==--;:-=-</text>
+<text x="20.8" y="114.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-===----===--;:,..</text>
+<text x="44.8" y="122.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">,;;;;;::,....</text>
+<text x="54.4" y="130.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">.........</text>
+</g>
+<g class="f0" style="animation-delay:5.438s">
+<text x="54.4" y="74.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">*****+=-:</text>
+<text x="44.8" y="82.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-+++++==-;:,.</text>
+<text x="44.8" y="90.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-------;;::,.-===-</text>
+<text x="40.0" y="98.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-=====---;;:,.. -=</text>
+<text x="25.6" y="106.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">=- =+++++==--;:-=-</text>
+<text x="20.8" y="114.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-===----===--;:,..</text>
+<text x="44.8" y="122.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">,;;;;;::,....</text>
+<text x="54.4" y="130.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">.........</text>
+</g>
+<g class="f0" style="animation-delay:5.625s">
+<text x="54.4" y="74.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">*****+=-:</text>
+<text x="44.8" y="82.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-+++++==-;:,.</text>
+<text x="44.8" y="90.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-------;;::,.-===-</text>
+<text x="40.0" y="98.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-=====---;;:,.. -=</text>
+<text x="25.6" y="106.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">=- =+++++==--;:-=-</text>
+<text x="20.8" y="114.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-===----===--;:,..</text>
+<text x="44.8" y="122.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">,;;;;;::,....</text>
+<text x="54.4" y="130.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">.........</text>
+</g>
+<g class="f0" style="animation-delay:5.812s">
+<text x="54.4" y="74.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">*****+=-:</text>
+<text x="44.8" y="82.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-+++++==-;:,.</text>
+<text x="44.8" y="90.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-------;;::,.-===-</text>
+<text x="40.0" y="98.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-=====---;;:,.. -=</text>
+<text x="25.6" y="106.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">=- =+++++==--;:-=-</text>
+<text x="20.8" y="114.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">-===----===--;:,..</text>
+<text x="44.8" y="122.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">,;;;;;::,....</text>
+<text x="54.4" y="130.8" font-size="8" style="fill:#d8cfc0" xml:space="preserve">.........</text>
+</g>
+<g transform="rotate(-14 76 100)"><text font-size="9" text-anchor="middle" dy="3" style="fill:#b8956a">-o-<animateMotion dur="4.6s" begin="-1.70s" repeatCount="indefinite" path="M130.0,100.0A54.0,15.1 0 0 1 22.0,100.0A54.0,15.1 0 0 1 130.0,100.0"/><animate attributeName="opacity" values="1;0" keyTimes="0;0.5" calcMode="discrete" dur="4.6s" begin="-1.70s" repeatCount="indefinite"/></text></g>
+<text x="150.0" y="58.0" font-size="11" xml:space="preserve"><tspan fill="#8f9a6a">akroa@github</tspan><tspan fill="#7d7566">:</tspan><tspan fill="#b8956a">~/RALEK</tspan><tspan fill="#7d7566">$ </tspan><tspan fill="#d8cfc0">cat README</tspan></text>
+<text x="150.0" y="82.0" font-size="14" font-weight="bold" xml:space="preserve"><tspan fill="#b8956a">RALEK</tspan></text>
+<text x="150.0" y="104.0" font-size="12" xml:space="preserve"><tspan fill="#a89f8f">dual-reality e-commerce</tspan></text>
+<text x="150.0" y="121.0" font-size="12" xml:space="preserve"><tspan fill="#a89f8f">infrastructure for the agentic web</tspan></text>
+<text x="150.0" y="156.0" font-size="12" xml:space="preserve"><tspan fill="#b8956a">● </tspan><tspan fill="#d8cfc0">repo</tspan></text>
+<text text-anchor="end" x="414.0" y="156.0" font-size="11" xml:space="preserve"><tspan fill="#7d7566">open →</tspan></text>
+</svg>
