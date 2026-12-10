@@ -1,13 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="950" viewBox="0 0 860 950">
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="1055" viewBox="0 0 860 1055">
 <style>text{font-family:"JetBrains Mono","SFMono-Regular",Menlo,Consolas,"DejaVu Sans Mono","Liberation Mono",monospace;white-space:pre;fill:#d8cfc0}.b{animation:b 1.1s step-end infinite}@keyframes b{50%{opacity:0}}.f0{opacity:0;animation:f0 7.68s step-end infinite}@keyframes f0{0%{opacity:1}1.0417%{opacity:0}100%{opacity:0}}.f1{opacity:0;animation:f1 6.4s step-end infinite}@keyframes f1{0%{opacity:1}3.1250%{opacity:0}100%{opacity:0}}.f2{opacity:0;animation:f2 8.0s step-end infinite}@keyframes f2{0%{opacity:1}3.1250%{opacity:0}100%{opacity:0}}.f3{opacity:0;animation:f3 4.8s step-end infinite}@keyframes f3{0%{opacity:1}3.1250%{opacity:0}100%{opacity:0}}.f4{opacity:0;animation:f4 5.6s step-end infinite}@keyframes f4{0%{opacity:1}3.1250%{opacity:0}100%{opacity:0}}.f5{opacity:0;animation:f5 4.0s step-end infinite}@keyframes f5{0%{opacity:1}3.1250%{opacity:0}100%{opacity:0}}.f6{opacity:0;animation:f6 7.2s step-end infinite}@keyframes f6{0%{opacity:1}3.1250%{opacity:0}100%{opacity:0}}</style>
-<rect width="860" height="950" rx="8" fill="#14120f"/>
+<rect width="860" height="1055" rx="8" fill="#14120f"/>
 <path d="M0 8a8 8 0 0 1 8-8h844a8 8 0 0 1 8 8v20H0z" fill="#1b1814"/>
 <line x1="0" y1="28.5" x2="860" y2="28.5" stroke="#3a352e"/>
 <circle cx="16" cy="14" r="4.5" fill="#3a352e"/>
 <circle cx="32" cy="14" r="4.5" fill="#7d7566"/>
 <circle cx="48" cy="14" r="4.5" fill="#b8956a"/>
-<text x="430.0" y="18.5" font-size="11" text-anchor="middle" fill="#7d7566">akroa@github: ~ — zsh — 107×52</text>
-<rect x=".5" y=".5" width="859" height="949" rx="8" fill="none" stroke="#3a352e"/>
+<text x="430.0" y="18.5" font-size="11" text-anchor="middle" fill="#7d7566">akroa@github: ~ — zsh — 107×58</text>
+<rect x=".5" y=".5" width="859" height="1054" rx="8" fill="none" stroke="#3a352e"/>
 <text x="24.0" y="56.0" font-size="13" xml:space="preserve"><tspan fill="#8f9a6a">akroa@github</tspan><tspan fill="#7d7566">:</tspan><tspan fill="#b8956a">~</tspan><tspan fill="#7d7566">$ </tspan><tspan fill="#d8cfc0">./blackhole --render &amp;&amp; fastfetch</tspan></text>
 <g class="f0" style="animation-delay:0.000s">
 <text x="24.0" y="84.0" font-size="11" style="fill:#d8cfc0" xml:space="preserve">:</text>
@@ -4735,12 +4735,17 @@
 <text x="768.3" y="672.9" font-size="12" text-anchor="middle" style="fill:#d8cfc0">gsap/</text>
 <text x="768.3" y="688.9" font-size="10" text-anchor="middle" style="fill:#7d7566">frontend</text>
 <text x="24.0" y="728.8" font-size="13" xml:space="preserve"><tspan fill="#8f9a6a">akroa@github</tspan><tspan fill="#7d7566">:</tspan><tspan fill="#b8956a">~</tspan><tspan fill="#7d7566">$ </tspan><tspan fill="#d8cfc0">gh stats --user Ashira-senthal</tspan></text>
-<text x="40.0" y="749.8" font-size="13" xml:space="preserve"><tspan fill="#b8956a">repos     </tspan><tspan fill="#d8cfc0">--      </tspan><tspan fill="#b8956a">stars     </tspan><tspan fill="#d8cfc0">--      </tspan><tspan fill="#b8956a">followers </tspan><tspan fill="#d8cfc0">--</tspan></text>
-<text x="40.0" y="770.8" font-size="13" xml:space="preserve"><tspan fill="#b8956a">commits   </tspan><tspan fill="#7d7566">syncs with the daily github action</tspan></text>
-<text x="40.0" y="791.8" font-size="13" xml:space="preserve"><tspan fill="#7d7566"># no data yet — run the 'build profile' action once</tspan></text>
-<text x="24.0" y="831.7" font-size="13" xml:space="preserve"><tspan fill="#8f9a6a">akroa@github</tspan><tspan fill="#7d7566">:</tspan><tspan fill="#b8956a">~</tspan><tspan fill="#7d7566">$ </tspan><tspan fill="#d8cfc0">ls ~/projects</tspan></text>
-<text x="40.0" y="852.7" font-size="13" xml:space="preserve"><tspan fill="#b8956a">RALEK/   Gray-wolf-optimization/</tspan><tspan fill="#7d7566">    ↓ open a pane</tspan></text>
-<text x="24.0" y="892.6" font-size="13" xml:space="preserve"><tspan fill="#7d7566"># “Programs must be written for people to read.” — Abelson &amp; Sussman</tspan></text>
-<text x="24.0" y="926.2" font-size="13" xml:space="preserve"><tspan fill="#8f9a6a">akroa@github</tspan><tspan fill="#7d7566">:</tspan><tspan fill="#b8956a">~</tspan><tspan fill="#7d7566">$ </tspan><tspan fill="#d8cfc0"></tspan></text>
-<rect class="b" x="148.8" y="914.1999999999999" width="8" height="15" fill="#b8956a"/>
+<text x="40.0" y="749.8" font-size="13" xml:space="preserve"><tspan fill="#b8956a">repos     </tspan><tspan fill="#d8cfc0">7       </tspan><tspan fill="#b8956a">stars     </tspan><tspan fill="#d8cfc0">3       </tspan><tspan fill="#b8956a">followers </tspan><tspan fill="#d8cfc0">6</tspan></text>
+<text x="40.0" y="770.8" font-size="13" xml:space="preserve"><tspan fill="#b8956a">commits   </tspan><tspan fill="#d8cfc0">62 in the last year       </tspan><tspan fill="#b8956a">streak </tspan><tspan fill="#d8cfc0">1d </tspan><tspan fill="#7d7566">(best 3d)</tspan></text>
+<text x="40.0" y="791.8" font-size="13" xml:space="preserve"><tspan fill="#b8956a">activity  </tspan><tspan fill="#8f9a6a">                 ▁▁                  █       ▁ ▂▂▂▁▃</tspan><tspan fill="#7d7566">  52w</tspan></text>
+<text x="40.0" y="812.8" font-size="13" xml:space="preserve"><tspan fill="#b8956a">python    </tspan><tspan fill="#b8956a">███████████████████░░░░░░░░░</tspan><tspan fill="#7d7566">  67.0%</tspan></text>
+<text x="40.0" y="833.8" font-size="13" xml:space="preserve"><tspan fill="#b8956a">jupyter no</tspan><tspan fill="#b8956a">███████░░░░░░░░░░░░░░░░░░░░░</tspan><tspan fill="#7d7566">  25.8%</tspan></text>
+<text x="40.0" y="854.8" font-size="13" xml:space="preserve"><tspan fill="#b8956a">css       </tspan><tspan fill="#b8956a">█░░░░░░░░░░░░░░░░░░░░░░░░░░░</tspan><tspan fill="#7d7566">   4.2%</tspan></text>
+<text x="40.0" y="875.8" font-size="13" xml:space="preserve"><tspan fill="#b8956a">html      </tspan><tspan fill="#b8956a">█░░░░░░░░░░░░░░░░░░░░░░░░░░░</tspan><tspan fill="#7d7566">   2.0%</tspan></text>
+<text x="40.0" y="896.8" font-size="13" xml:space="preserve"><tspan fill="#b8956a">shell     </tspan><tspan fill="#b8956a">░░░░░░░░░░░░░░░░░░░░░░░░░░░░</tspan><tspan fill="#7d7566">   1.0%</tspan></text>
+<text x="24.0" y="936.7" font-size="13" xml:space="preserve"><tspan fill="#8f9a6a">akroa@github</tspan><tspan fill="#7d7566">:</tspan><tspan fill="#b8956a">~</tspan><tspan fill="#7d7566">$ </tspan><tspan fill="#d8cfc0">ls ~/projects</tspan></text>
+<text x="40.0" y="957.7" font-size="13" xml:space="preserve"><tspan fill="#b8956a">RALEK/   Gray-wolf-optimization/</tspan><tspan fill="#7d7566">    ↓ open a pane</tspan></text>
+<text x="24.0" y="997.6" font-size="13" xml:space="preserve"><tspan fill="#7d7566"># “Programs must be written for people to read.” — Abelson &amp; Sussman</tspan></text>
+<text x="24.0" y="1031.2" font-size="13" xml:space="preserve"><tspan fill="#8f9a6a">akroa@github</tspan><tspan fill="#7d7566">:</tspan><tspan fill="#b8956a">~</tspan><tspan fill="#7d7566">$ </tspan><tspan fill="#d8cfc0"></tspan></text>
+<rect class="b" x="148.8" y="1019.1999999999998" width="8" height="15" fill="#b8956a"/>
 </svg>
