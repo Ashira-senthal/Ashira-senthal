@@ -1,0 +1,981 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="803" height="418" viewBox="0 0 803 418" xmlns:c2pa="http://c2pa.org/manifest">
+<style>
+text{font-family:"JetBrains Mono","SFMono-Regular",Menlo,Consolas,monospace;white-space:pre}
+.f{opacity:0;animation:s 4.2s linear infinite}
+@keyframes s{0%{opacity:1}2.778%{opacity:0}100%{opacity:0}}
+</style>
+<rect width="100%" height="100%" rx="6" fill="#14120f"/>
+<rect x=".5" y=".5" width="802" height="417" rx="6" fill="none" stroke="#3a352e"/>
+<g class="f" style="animation-delay:0.000s" fill="#d8cfc0" font-size="11">
+<text x="24" y="34" xml:space="preserve">:</text>
+<text x="24" y="47" xml:space="preserve">                           :</text>
+<text x="24" y="60" xml:space="preserve">                                                      :</text>
+<text x="24" y="73" xml:space="preserve">                           ........</text>
+<text x="24" y="86" xml:space="preserve">                      ...,,::;;;;::,,...</text>
+<text x="24" y="99" xml:space="preserve">                   ..,:;-==+******+==-;:,..</text>
+<text x="24" y="112" xml:space="preserve">                 ..,:;-=++**********++=-;:,..</text>
+<text x="24" y="125" xml:space="preserve">               ..,:;--=---;;;::::;;;---=--;:,..</text>
+<text x="24" y="138" xml:space="preserve">              .,,:;;;;:,;=*%%%%%%%%*=;,:;;;;:,,.</text>
+<text x="24" y="151" xml:space="preserve">             .,::;::,,=#%#=;:    :;=#%#=,,::;::,.</text>
+<text x="24" y="164" xml:space="preserve">            .,::;::,;#%+;            ;+%#;,::;::,.</text>
+<text x="24" y="177" xml:space="preserve">           .,:;;;:,-%%-                -%%-,:;;;:,.</text>
+<text x="24" y="190" xml:space="preserve">      ....,,,;--;;-*%=                  =%*=====--;::,,..</text>
+<text x="24" y="203" xml:space="preserve">   ...,,,:::;-=----%#;                  ;#%@%%#**+=-;:,,...</text>
+<text x="24" y="216" xml:space="preserve">   .....,,,,,,,,,,-%#;                  ;#%+==-;;::,,,.....</text>
+<text x="24" y="229" xml:space="preserve">       ......,::,,:*%=-=+***#***++=--;;;=%*:::::,,,,.....</text>
+<text x="24" y="242" xml:space="preserve">           ..,:::,.-%%-,,,::::;;;;;;;;:-%%-,,:::,..</text>
+<text x="24" y="255" xml:space="preserve">            ..,:::,.;#%+;            ;+%#;.,:::,..</text>
+<text x="24" y="268" xml:space="preserve">             ..,:::,,,=#%#=;:    :;=#%#=,,,:::,..</text>
+<text x="24" y="281" xml:space="preserve">              ..,,:::,,,;=*%%%%%%%%*=;,,,:::,,..</text>
+<text x="24" y="294" xml:space="preserve">               ...,,,,,,,...,,::,,...,,,,,,,...</text>
+<text x="24" y="307" xml:space="preserve">                  ...,,,,,,........,,,,,,...</text>
+<text x="24" y="320" xml:space="preserve">                     ....................</text>
+<text x="24" y="333" xml:space="preserve">                             ....</text>
+<text x="24" y="346" xml:space="preserve">              -</text>
+</g>
+<g class="f" style="animation-delay:0.117s" fill="#d8cfc0" font-size="11">
+<text x="24" y="34" xml:space="preserve">;</text>
+<text x="24" y="47" xml:space="preserve">                           ;</text>
+<text x="24" y="60" xml:space="preserve">                                                      ;</text>
+<text x="24" y="73" xml:space="preserve">                           ........</text>
+<text x="24" y="86" xml:space="preserve">                      ...,,:::;;;:::,,..</text>
+<text x="24" y="99" xml:space="preserve">                   ..,::;-=++*****++=-;:,..</text>
+<text x="24" y="112" xml:space="preserve">                 ..,:;-=++++*********++=-;:,.</text>
+<text x="24" y="125" xml:space="preserve">               ..,:;;----;;;:::::;;;--===-;:,..</text>
+<text x="24" y="138" xml:space="preserve">              ..,:;;;::,;=*%%%%%%%%*=;::;;;;:,,.</text>
+<text x="24" y="151" xml:space="preserve">             .,::;::,,=#%#=;:    :;=#%#=,,:;;::,.</text>
+<text x="24" y="164" xml:space="preserve">            .,:;;::,;#%+;            ;+%#;,::;::,.</text>
+<text x="24" y="177" xml:space="preserve">           .,:;;;:,-%%-                -%%-,::;::,.</text>
+<text x="24" y="190" xml:space="preserve">      ....,,:;--;;-*%=                  =%*====---;::,,..</text>
+<text x="24" y="203" xml:space="preserve">   ...,,,:::;-==---%#;                  ;#%%%%##*+=-;::,,..</text>
+<text x="24" y="216" xml:space="preserve">   ......,,,,,,,,,-%#;                  ;#%*+==-;;::,,....</text>
+<text x="24" y="229" xml:space="preserve">        .....,::,,:*%==++******++=--;;;:=%*:,,,,,,,......</text>
+<text x="24" y="242" xml:space="preserve">           ..,:::,.-%%-,,,::::;;;;;;;;:-%%-,,::,,.</text>
+<text x="24" y="255" xml:space="preserve">            ..,:::,.;#%+;            ;+%#;.,:::,..</text>
+<text x="24" y="268" xml:space="preserve">             ..,:::,,,=#%#=;:    :;=#%#=,,,:::,..</text>
+<text x="24" y="281" xml:space="preserve">              ..,,::,,.,;=*%%%%%%%%*=;,,,::::,..</text>
+<text x="24" y="294" xml:space="preserve">                ..,,,,,,....,,::,,...,,,::,,...</text>
+<text x="24" y="307" xml:space="preserve">                  ...,,,,,.........,,,,,,,...</text>
+<text x="24" y="320" xml:space="preserve">                     .....................</text>
+<text x="24" y="333" xml:space="preserve">                             ......</text>
+<text x="24" y="346" xml:space="preserve">              :</text>
+</g>
+<g class="f" style="animation-delay:0.233s" fill="#d8cfc0" font-size="11">
+<text x="24" y="34" xml:space="preserve">-</text>
+<text x="24" y="47" xml:space="preserve">                           -</text>
+<text x="24" y="60" xml:space="preserve">                                                      -</text>
+<text x="24" y="73" xml:space="preserve">                            .......</text>
+<text x="24" y="86" xml:space="preserve">                      ...,,:::;;;:::,,..</text>
+<text x="24" y="99" xml:space="preserve">                   ..,,:;-=++*****++=-;:,..</text>
+<text x="24" y="112" xml:space="preserve">                 ..,:;--=+++++********+=-;:,.</text>
+<text x="24" y="125" xml:space="preserve">               ..,::;---;;;::::::;;--=====-;,..</text>
+<text x="24" y="138" xml:space="preserve">              ..,::;;::,;=*%%%%%%%%*=;:;;--;;:,.</text>
+<text x="24" y="151" xml:space="preserve">             .,::;::,,=#%#=;:    :;=#%#=,::;;::,.</text>
+<text x="24" y="164" xml:space="preserve">            .,:;;;:,;#%+;            ;+%#;,::;::,.</text>
+<text x="24" y="177" xml:space="preserve">           .,:;-;:,-%%-                -%%-,::;:,..</text>
+<text x="24" y="190" xml:space="preserve">      ....,,:;-=---*%=                  =%*-------;;:,,..</text>
+<text x="24" y="203" xml:space="preserve">   ...,,,:::;-==-;-%#;                  ;#%%%%##*+=--;:,,..</text>
+<text x="24" y="216" xml:space="preserve">   ..........,::,:-%#;                  ;#%**+=--;::,,,...</text>
+<text x="24" y="229" xml:space="preserve">        .....,::,,:*%==++*****++=--;;;::=%*:,,,,,,......</text>
+<text x="24" y="242" xml:space="preserve">           ..,:::,.-%%-,,::::;;;;;;;;::-%%-,,::,,.</text>
+<text x="24" y="255" xml:space="preserve">            ..,:::,.;#%+;            ;+%#;.,:::,..</text>
+<text x="24" y="268" xml:space="preserve">             ..,:::,,,=#%#=;:    :;=#%#=,,,:::,..</text>
+<text x="24" y="281" xml:space="preserve">              ..,,::,,.,;=*%%%%%%%%*=;,,,::::,..</text>
+<text x="24" y="294" xml:space="preserve">                ..,,,,,,....,,::,,...,,:::,,...</text>
+<text x="24" y="307" xml:space="preserve">                  ....,,,.........,,,,,,,,...</text>
+<text x="24" y="320" xml:space="preserve">                     .....................</text>
+<text x="24" y="333" xml:space="preserve">                             .......</text>
+<text x="24" y="346" xml:space="preserve">              ;</text>
+</g>
+<g class="f" style="animation-delay:0.350s" fill="#d8cfc0" font-size="11">
+<text x="24" y="34" xml:space="preserve">:</text>
+<text x="24" y="47" xml:space="preserve">                           :</text>
+<text x="24" y="60" xml:space="preserve">                                                      :</text>
+<text x="24" y="73" xml:space="preserve">                            .......</text>
+<text x="24" y="86" xml:space="preserve">                      ...,,:::;;;:::,,...</text>
+<text x="24" y="99" xml:space="preserve">                   ..,,:;--=++****++=-;:,,..</text>
+<text x="24" y="112" xml:space="preserve">                 ..,::;-===++++********+-;:,..</text>
+<text x="24" y="125" xml:space="preserve">               ..,,:;;;;;;;::::::;;--=+++=-;:,.</text>
+<text x="24" y="138" xml:space="preserve">              .,,::;::,,;=*%%%%%%%%*=;:;----;:,.</text>
+<text x="24" y="151" xml:space="preserve">            ..,::;::,,=#%#=;:    :;=#%#=,:;;;;:,.</text>
+<text x="24" y="164" xml:space="preserve">           ..,:;;;:,;#%+;            ;+%#;,::;::,.</text>
+<text x="24" y="177" xml:space="preserve">           .,:---;,-%%-                -%%-,::;:,..</text>
+<text x="24" y="190" xml:space="preserve">      ...,,,:-==---*%=                  =%*-------;;:,,..</text>
+<text x="24" y="203" xml:space="preserve">   ...,,,,::;=++-;-%#;                  ;#%#####*++=-;::,..</text>
+<text x="24" y="216" xml:space="preserve">   ..........,::,:-%#;                  ;#%#*++=-;;::,,....</text>
+<text x="24" y="229" xml:space="preserve">         ....,:::::*%==+*****++=--;;;:::=%*:,,,,,.......</text>
+<text x="24" y="242" xml:space="preserve">           ..,:::,.-%%-,::::;;;;;;;;:::-%%-,,,:,,.</text>
+<text x="24" y="255" xml:space="preserve">            ..,:::,.;#%+;            ;+%#;.,:::,..</text>
+<text x="24" y="268" xml:space="preserve">             ..,:::,,,=#%#=;:    :;=#%#=,,,:::,..</text>
+<text x="24" y="281" xml:space="preserve">              ..,,,,,,.,;=*%%%%%%%%*=;,,,::::,..</text>
+<text x="24" y="294" xml:space="preserve">                ..,,,,,.....,,::,,..,,,::::,...</text>
+<text x="24" y="307" xml:space="preserve">                  ...............,,,,,,,,,...</text>
+<text x="24" y="320" xml:space="preserve">                     .............,,......</text>
+<text x="24" y="333" xml:space="preserve">                             .......</text>
+<text x="24" y="346" xml:space="preserve">              -</text>
+</g>
+<g class="f" style="animation-delay:0.467s" fill="#d8cfc0" font-size="11">
+<text x="24" y="34" xml:space="preserve">;</text>
+<text x="24" y="47" xml:space="preserve">                           ;</text>
+<text x="24" y="60" xml:space="preserve">                                                      ;</text>
+<text x="24" y="73" xml:space="preserve">                            .......</text>
+<text x="24" y="86" xml:space="preserve">                      ...,,,::::::::,,...</text>
+<text x="24" y="99" xml:space="preserve">                   ...,:;;-==++***++=-;:,,..</text>
+<text x="24" y="112" xml:space="preserve">                 ..,,:;--===++++***##**+=;:,..</text>
+<text x="24" y="125" xml:space="preserve">               ..,,:;;;;;::::::::;;-==++++-;:,.</text>
+<text x="24" y="138" xml:space="preserve">              .,,::;::,,;=*%%%%%%%%*=;:;-==-;:,..</text>
+<text x="24" y="151" xml:space="preserve">            ..,:;;;:,,=#%#=;:    :;=#%#=,:;;;;:,.</text>
+<text x="24" y="164" xml:space="preserve">           ..,:;-;:,;#%+;            ;+%#;,:;;::,.</text>
+<text x="24" y="177" xml:space="preserve">           .,;-=-;,-%%-                -%%-,::;:,..</text>
+<text x="24" y="190" xml:space="preserve">      ...,,,:-==---*%=                  =%*;-----;;;:,,..</text>
+<text x="24" y="203" xml:space="preserve">   ...,,,,,:;=++=;-%#;                  ;#%#####*++=-;::,...</text>
+<text x="24" y="216" xml:space="preserve">   .........,,::::-%#;                  ;#%%#*+==-;;:,,....</text>
+<text x="24" y="229" xml:space="preserve">          ...,::::;*%=++****++=--;;:::::=%*:,,,,,.......</text>
+<text x="24" y="242" xml:space="preserve">           ..,:::,.-%%-,::::;;;;;;;::::-%%-,,,,,..</text>
+<text x="24" y="255" xml:space="preserve">            ..,:::,.;#%+;            ;+%#;.,::,,..</text>
+<text x="24" y="268" xml:space="preserve">             ..,:::,.,=#%#=;:    :;=#%#=,,,:::,..</text>
+<text x="24" y="281" xml:space="preserve">              ..,,,,,,.,;=*%%%%%%%%*=;,,,::::,..</text>
+<text x="24" y="294" xml:space="preserve">                ...,,,,.....,,::,,..,,,::::,,..</text>
+<text x="24" y="307" xml:space="preserve">                  ...............,,,,,:,,,...</text>
+<text x="24" y="320" xml:space="preserve">                      ...........,,,,,....</text>
+<text x="24" y="333" xml:space="preserve">                             ........</text>
+<text x="24" y="346" xml:space="preserve">              :</text>
+</g>
+<g class="f" style="animation-delay:0.583s" fill="#d8cfc0" font-size="11">
+<text x="24" y="34" xml:space="preserve">-</text>
+<text x="24" y="47" xml:space="preserve">                           -</text>
+<text x="24" y="60" xml:space="preserve">                                                      -</text>
+<text x="24" y="73" xml:space="preserve">                            .......</text>
+<text x="24" y="86" xml:space="preserve">                       ...,,::::::::,,...</text>
+<text x="24" y="99" xml:space="preserve">                   ...,::;--=+++**++==-;:,..</text>
+<text x="24" y="112" xml:space="preserve">                 ..,,:;;--====+++**###*+=-:,..</text>
+<text x="24" y="125" xml:space="preserve">               ..,,::;;;:::::::::;;-=++**+=;:,.</text>
+<text x="24" y="138" xml:space="preserve">              .,,:;;::,,;=*%%%%%%%%*=;:;-===-:,..</text>
+<text x="24" y="151" xml:space="preserve">            ..,:;;;:,,=#%#=;:    :;=#%#=,:;--;:,..</text>
+<text x="24" y="164" xml:space="preserve">           ..:;--;:,;#%+;            ;+%#;,:;;;:,.</text>
+<text x="24" y="177" xml:space="preserve">           .,;-=-;:-%%-                -%%-,::;:,..</text>
+<text x="24" y="190" xml:space="preserve">      ...,,,;-++=--*%=                  =%*;;;--;;;;::,..</text>
+<text x="24" y="203" xml:space="preserve">   ....,,,,,;=**=;-%#;                  ;#%**##**++=-;;:,,..</text>
+<text x="24" y="216" xml:space="preserve">    ........,,:::;-%#;                  ;#%%##*+=--;::,,...</text>
+<text x="24" y="229" xml:space="preserve">          ...,::::;*%=+++*+++==-;;::::::=%*:,,,,,......</text>
+<text x="24" y="242" xml:space="preserve">           ..,:::,.-%%-:::::;;;;;;:::::-%%-,,,,,..</text>
+<text x="24" y="255" xml:space="preserve">            ..,:::,.;#%+;            ;+%#;.,,:,,..</text>
+<text x="24" y="268" xml:space="preserve">             ..,,:,,.,=#%#=;:    :;=#%#=,,,:::,..</text>
+<text x="24" y="281" xml:space="preserve">              ..,,,,,..,;=*%%%%%%%%*=;,,,::::,..</text>
+<text x="24" y="294" xml:space="preserve">                ...,,,,.....,,::,,..,,:::::,,..</text>
+<text x="24" y="307" xml:space="preserve">                  ..............,,,,,:::,,...</text>
+<text x="24" y="320" xml:space="preserve">                      ..........,,,,,,....</text>
+<text x="24" y="333" xml:space="preserve">                            .........</text>
+<text x="24" y="346" xml:space="preserve">              ;</text>
+</g>
+<g class="f" style="animation-delay:0.700s" fill="#d8cfc0" font-size="11">
+<text x="24" y="34" xml:space="preserve">:</text>
+<text x="24" y="47" xml:space="preserve">                           :</text>
+<text x="24" y="60" xml:space="preserve">                                                      :</text>
+<text x="24" y="73" xml:space="preserve">                             ......</text>
+<text x="24" y="86" xml:space="preserve">                       ...,,,:::::::,,...</text>
+<text x="24" y="99" xml:space="preserve">                    ..,,:;;-==++++++==-;:,..</text>
+<text x="24" y="112" xml:space="preserve">                 ..,,::;;---===++**###*+=-:,..</text>
+<text x="24" y="125" xml:space="preserve">               ..,,::;;::::::::::;;-=++**+=-:,.</text>
+<text x="24" y="138" xml:space="preserve">             ..,::;;::,,;=*%%%%%%%%*=;;-==+=-;,..</text>
+<text x="24" y="151" xml:space="preserve">            ..,:;;;:,,=#%#=;:    :;=#%#=:;----:,..</text>
+<text x="24" y="164" xml:space="preserve">           .,:;---;,;#%+;            ;+%#;,:;;;:,.</text>
+<text x="24" y="177" xml:space="preserve">          ..:;===;:-%%-                -%%-,:;;:,..</text>
+<text x="24" y="190" xml:space="preserve">      ...,,,;=++=--*%=                  =%*:;;;;;;;:::,..</text>
+<text x="24" y="203" xml:space="preserve">   ....,,,,,;+**=;-%#;                  ;#%+*****++=--;:,,..</text>
+<text x="24" y="216" xml:space="preserve">    ........,,:::;-%#;                  ;#%%%#*++=-;;:,,...</text>
+<text x="24" y="229" xml:space="preserve">         ...,,:::;;*%=++++++==-;;:::::::=%*:,,,,,......</text>
+<text x="24" y="242" xml:space="preserve">           ..,:::,.-%%-:::::;;;;;::::::-%%-,,,,,..</text>
+<text x="24" y="255" xml:space="preserve">            ..,::,,.;#%+;            ;+%#;.,,,,,..</text>
+<text x="24" y="268" xml:space="preserve">             ..,,,,,.,=#%#=;:    :;=#%#=,,,::,,..</text>
+<text x="24" y="281" xml:space="preserve">              ...,,,,..,;=*%%%%%%%%*=;,,,:::,,..</text>
+<text x="24" y="294" xml:space="preserve">                ....,,......,,::,,..,,:::::,...</text>
+<text x="24" y="307" xml:space="preserve">                  .............,,,,,::::,,...</text>
+<text x="24" y="320" xml:space="preserve">                      .........,,,,,,,....</text>
+<text x="24" y="333" xml:space="preserve">                            ..........</text>
+<text x="24" y="346" xml:space="preserve">              -</text>
+</g>
+<g class="f" style="animation-delay:0.817s" fill="#d8cfc0" font-size="11">
+<text x="24" y="34" xml:space="preserve">;</text>
+<text x="24" y="47" xml:space="preserve">                           ;</text>
+<text x="24" y="60" xml:space="preserve">                                                      ;</text>
+<text x="24" y="73" xml:space="preserve">                             ......</text>
+<text x="24" y="86" xml:space="preserve">                       ...,,,:::::::,,...</text>
+<text x="24" y="99" xml:space="preserve">                    ..,,::;--==+++++==-;:,..</text>
+<text x="24" y="112" xml:space="preserve">                 ..,,::;;;---===++**##**=-;,..</text>
+<text x="24" y="125" xml:space="preserve">               ..,:::;:::::,,,::::;-=+****+-:,..</text>
+<text x="24" y="138" xml:space="preserve">             ..,:;;;::,,;=*%%%%%%%%*=;;-=+++-;:..</text>
+<text x="24" y="151" xml:space="preserve">            .,:;--;:,,=#%#=;:    :;=#%#=:;-==-;,..</text>
+<text x="24" y="164" xml:space="preserve">           .,:;==-;,;#%+;            ;+%#;:;--;:,.</text>
+<text x="24" y="177" xml:space="preserve">          ..:-=+=-:-%%-                -%%-,:;;:,..</text>
+<text x="24" y="190" xml:space="preserve">      ...,,,;=+*=--*%=                  =%*::;;;;;;:::,..</text>
+<text x="24" y="203" xml:space="preserve">   .....,,,:-+**=;-%#;                  ;#%++***+++=--;::,..</text>
+<text x="24" y="216" xml:space="preserve">     .......,,::;;-%#;                  ;#%@%##*+=--;::,,..</text>
+<text x="24" y="229" xml:space="preserve">         ...,,:::;-*%=+++++==-;;;:::::::=%*:,,,,,......</text>
+<text x="24" y="242" xml:space="preserve">           ..,:::,.-%%-:::::;;;:::::::,-%%-,.,,,..</text>
+<text x="24" y="255" xml:space="preserve">            ..,,:,,.;#%+;            ;+%#;.,,,,,..</text>
+<text x="24" y="268" xml:space="preserve">             ..,,,,,.,=#%#=;:    :;=#%#=,,,::,,..</text>
+<text x="24" y="281" xml:space="preserve">              ...,,,,..,;=*%%%%%%%%*=;,,,:::,,..</text>
+<text x="24" y="294" xml:space="preserve">                ............,,::,,.,,,:::::,..</text>
+<text x="24" y="307" xml:space="preserve">                   ...........,,,,,:::::,,...</text>
+<text x="24" y="320" xml:space="preserve">                      ........,,,,,,,,,...</text>
+<text x="24" y="333" xml:space="preserve">                            ..........</text>
+<text x="24" y="346" xml:space="preserve">              :</text>
+</g>
+<g class="f" style="animation-delay:0.933s" fill="#d8cfc0" font-size="11">
+<text x="24" y="34" xml:space="preserve">-</text>
+<text x="24" y="47" xml:space="preserve">                           -</text>
+<text x="24" y="60" xml:space="preserve">                                                      -</text>
+<text x="24" y="73" xml:space="preserve">                              ....</text>
+<text x="24" y="86" xml:space="preserve">                       ....,,,:::::,,,...</text>
+<text x="24" y="99" xml:space="preserve">                    ..,,::;;--==++++==-;:,..</text>
+<text x="24" y="112" xml:space="preserve">                 ..,,::;;;;---==++**##**+-;,..</text>
+<text x="24" y="125" xml:space="preserve">               ..,::;;::::,,,,::::;-=+****+-;,..</text>
+<text x="24" y="138" xml:space="preserve">             ..,:;;;;:,,;=*%%%%%%%%*=;;-=+++=;:..</text>
+<text x="24" y="151" xml:space="preserve">            .,:;---;:,=#%#=;:    :;=#%#=:;-==-;:..</text>
+<text x="24" y="164" xml:space="preserve">           .,:-===;:;#%+;            ;+%#;:;---:,.</text>
+<text x="24" y="177" xml:space="preserve">          ..:-+++-:-%%-                -%%-,:;;;:,.</text>
+<text x="24" y="190" xml:space="preserve">      ...,,,;=**+--*%=                  =%*:::;;;;:::,,..</text>
+<text x="24" y="203" xml:space="preserve">   ......,,:-+**+;-%#;                  ;#%=+++++++=--;::,..</text>
+<text x="24" y="216" xml:space="preserve">     .......,:::;-=%#;                  ;#%@%%#*++=-;;:,,..</text>
+<text x="24" y="229" xml:space="preserve">         ....,:::;-*%=++++==--;;::::::::=%*::,,,,,.....</text>
+<text x="24" y="242" xml:space="preserve">           ..,:::,.-%%-::::::::::::::,,-%%-..,,...</text>
+<text x="24" y="255" xml:space="preserve">            ..,,:,,.;#%+;            ;+%#;.,,,,..</text>
+<text x="24" y="268" xml:space="preserve">             ..,,,,,.,=#%#=;:    :;=#%#=,,,,,,,..</text>
+<text x="24" y="281" xml:space="preserve">              ...,,,...,;=*%%%%%%%%*=;,,,:::,,..</text>
+<text x="24" y="294" xml:space="preserve">                ............,,::,,.,,,:::::,..</text>
+<text x="24" y="307" xml:space="preserve">                   ..........,,,,,,:::::,,...</text>
+<text x="24" y="320" xml:space="preserve">                      .......,,,,,,,,,,...</text>
+<text x="24" y="333" xml:space="preserve">                           ...........</text>
+<text x="24" y="346" xml:space="preserve">              ;</text>
+</g>
+<g class="f" style="animation-delay:1.050s" fill="#d8cfc0" font-size="11">
+<text x="24" y="34" xml:space="preserve">:</text>
+<text x="24" y="47" xml:space="preserve">                           :</text>
+<text x="24" y="60" xml:space="preserve">                                                      :</text>
+<text x="24" y="73" xml:space="preserve">                               ...</text>
+<text x="24" y="86" xml:space="preserve">                       ....,,,:::::,,,...</text>
+<text x="24" y="99" xml:space="preserve">                    ...,,::;;--===+==--;:,..</text>
+<text x="24" y="112" xml:space="preserve">                 ..,,:::;;;;;--==++**#**+-;:..</text>
+<text x="24" y="125" xml:space="preserve">               ..,::;;:::,,,,,::::;-=+**#*+=;,..</text>
+<text x="24" y="138" xml:space="preserve">             ..,:;-;;:,,;=*%%%%%%%%*=;;-=+*+=-:,.</text>
+<text x="24" y="151" xml:space="preserve">            .,:;-=-;:,=#%#=;:    :;=#%#=:;=++=;:,.</text>
+<text x="24" y="164" xml:space="preserve">           .,:-=+=;:;#%+;            ;+%#;:;-=-;,..</text>
+<text x="24" y="177" xml:space="preserve">          .,:-+*+-:-%%-                -%%-,;;-;:,.</text>
+<text x="24" y="190" xml:space="preserve">      ...,,,;=**+--*%=                  =%*:::;;:::::,,...</text>
+<text x="24" y="203" xml:space="preserve">   ........:-+#*+;-%#;                  ;#%-==++++==--;::,..</text>
+<text x="24" y="216" xml:space="preserve">      ......,,:;;-=%#;                  ;#%@%%#**+=--;:,,...</text>
+<text x="24" y="229" xml:space="preserve">         ...,,::;;-*%=++===--;;:::::::::=%*:::,,,,.....</text>
+<text x="24" y="242" xml:space="preserve">           ..,,:,,.-%%-::::::::::::,,,,-%%-..,,...</text>
+<text x="24" y="255" xml:space="preserve">            ..,,,,,.;#%+;            ;+%#;.,,,,..</text>
+<text x="24" y="268" xml:space="preserve">             ..,,,,..,=#%#=;:    :;=#%#=,,,,,,,..</text>
+<text x="24" y="281" xml:space="preserve">               ...,,...,;=*%%%%%%%%*=;,,,:::,,..</text>
+<text x="24" y="294" xml:space="preserve">                ............,,::,,.,,,::::,,..</text>
+<text x="24" y="307" xml:space="preserve">                   .........,,,,,,::::::,,...</text>
+<text x="24" y="320" xml:space="preserve">                      ......,,,,,,,,,,,...</text>
+<text x="24" y="333" xml:space="preserve">                           ...........</text>
+<text x="24" y="346" xml:space="preserve">              -</text>
+</g>
+<g class="f" style="animation-delay:1.167s" fill="#d8cfc0" font-size="11">
+<text x="24" y="34" xml:space="preserve">;</text>
+<text x="24" y="47" xml:space="preserve">                           ;</text>
+<text x="24" y="60" xml:space="preserve">                                                      ;</text>
+<text x="24" y="86" xml:space="preserve">                       ....,,,,,::,,,,...</text>
+<text x="24" y="99" xml:space="preserve">                    ...,,::;;---=====--;:,..</text>
+<text x="24" y="112" xml:space="preserve">                 ..,,:::;;;;;;--==+*****+-;:,.</text>
+<text x="24" y="125" xml:space="preserve">               .,,:;;;;::,,,,,::::;-=+**#*+=;,..</text>
+<text x="24" y="138" xml:space="preserve">             ..,;---;:,,;=*%%%%%%%%*=;;-+***+-:,.</text>
+<text x="24" y="151" xml:space="preserve">            .,:-===;:,=#%#=;:    :;=#%#=:-=++=-:,.</text>
+<text x="24" y="164" xml:space="preserve">           .,;-++=-:;#%+;            ;+%#;:-==-;:..</text>
+<text x="24" y="177" xml:space="preserve">          .,:-+*+=;-%%-                -%%-:;--;:,.</text>
+<text x="24" y="190" xml:space="preserve">      ...,,,;+**+-;*%=                  =%*::;;;:::::,,...</text>
+<text x="24" y="203" xml:space="preserve">   ........:-+#*+;-%#;                  ;#%--=======--;::,..</text>
+<text x="24" y="216" xml:space="preserve">      .....,,::;-=+%#;                  ;#%@%%##*+==-;::,...</text>
+<text x="24" y="229" xml:space="preserve">        ....,,::;;-*%=====--;;:::::::::;=%*::::,,,,....</text>
+<text x="24" y="242" xml:space="preserve">           ..,,:,,,-%%-:::::::::::,,,,,-%%-.......</text>
+<text x="24" y="255" xml:space="preserve">            ..,,,,..;#%+;            ;+%#;..,,,..</text>
+<text x="24" y="268" xml:space="preserve">             ...,,,..,=#%#=;:    :;=#%#=,.,,,,..</text>
+<text x="24" y="281" xml:space="preserve">               ........,;=*%%%%%%%%*=;,,,::,,...</text>
+<text x="24" y="294" xml:space="preserve">                 ...........,,::,,.,,,::::,,..</text>
+<text x="24" y="307" xml:space="preserve">                   .......,,,,,,,:::::::,,...</text>
+<text x="24" y="320" xml:space="preserve">                      .....,,,,,,,,,,,,...</text>
+<text x="24" y="333" xml:space="preserve">                          ............</text>
+<text x="24" y="346" xml:space="preserve">              :</text>
+</g>
+<g class="f" style="animation-delay:1.283s" fill="#d8cfc0" font-size="11">
+<text x="24" y="34" xml:space="preserve">-</text>
+<text x="24" y="47" xml:space="preserve">                           -</text>
+<text x="24" y="60" xml:space="preserve">                                                      -</text>
+<text x="24" y="86" xml:space="preserve">                       .....,,,,,,,,,,...</text>
+<text x="24" y="99" xml:space="preserve">                   ....,,:::;;---====-;;:,..</text>
+<text x="24" y="112" xml:space="preserve">                 ..,,:::;;;;;;;--=++****+-;:,.</text>
+<text x="24" y="125" xml:space="preserve">               .,::;;;;::,,,,,::,::;-=**#*+=;:..</text>
+<text x="24" y="138" xml:space="preserve">             .,:;---;;:,;=*%%%%%%%%*=;;-+***+-:,.</text>
+<text x="24" y="151" xml:space="preserve">            .,:-=+=-:,=#%#=;:    :;=#%#=:-=+*+-:,.</text>
+<text x="24" y="164" xml:space="preserve">           .,;=+*+-:;#%+;            ;+%#;:-===;:..</text>
+<text x="24" y="177" xml:space="preserve">          .,:-+**=;-%%-                -%%-:;---:,.</text>
+<text x="24" y="190" xml:space="preserve">      ....,,;+*#+-;*%=                  =%*::;-;::::,,,...</text>
+<text x="24" y="203" xml:space="preserve">    .......:-+#*+;-%#;                  ;#%----=====--;;:,,.</text>
+<text x="24" y="216" xml:space="preserve">      .....,,::;-=+%#;                  ;#%@%%##*++=-;;:,,..</text>
+<text x="24" y="229" xml:space="preserve">        ....,,::;--*%====--;;:::::::;;;;=%*;;:::,,,,....</text>
+<text x="24" y="242" xml:space="preserve">            .,,,,,,-%%-:::::::::,,,,,,,-%%-.......</text>
+<text x="24" y="255" xml:space="preserve">            ..,,,,..;#%+;            ;+%#;..,,...</text>
+<text x="24" y="268" xml:space="preserve">             ...,,,..,=#%#=;:    :;=#%#=,.,,,,..</text>
+<text x="24" y="281" xml:space="preserve">               ........,;=*%%%%%%%%*=;,,,,,,,..</text>
+<text x="24" y="294" xml:space="preserve">                 ...........,,::,,.,,,::::,,..</text>
+<text x="24" y="307" xml:space="preserve">                   ......,,,,,,,,:::::::,,..</text>
+<text x="24" y="320" xml:space="preserve">                      .....,,,,,,,,,,,,...</text>
+<text x="24" y="333" xml:space="preserve">                          ............</text>
+<text x="24" y="346" xml:space="preserve">              ;</text>
+</g>
+<g class="f" style="animation-delay:1.400s" fill="#d8cfc0" font-size="11">
+<text x="24" y="34" xml:space="preserve">:</text>
+<text x="24" y="47" xml:space="preserve">                           :</text>
+<text x="24" y="60" xml:space="preserve">                                                      :</text>
+<text x="24" y="86" xml:space="preserve">                       .....,,,,,,,,,....</text>
+<text x="24" y="99" xml:space="preserve">                   ...,,,:::;;;-------;::,..</text>
+<text x="24" y="112" xml:space="preserve">                ...,:::;;;::;;;;-==++**++-;:,.</text>
+<text x="24" y="125" xml:space="preserve">              ..,:;;-;;::,,,,,::,::;-=+*#*+=;:..</text>
+<text x="24" y="138" xml:space="preserve">             .,:;-==-;:,;=*%%%%%%%%*=;;-+*#*+-:,.</text>
+<text x="24" y="151" xml:space="preserve">            .,;-++=-;,=#%#=;:    :;=#%#=:-+**+-:,.</text>
+<text x="24" y="164" xml:space="preserve">           .,;=+*+-;;#%+;            ;+%#;;-++=-:,.</text>
+<text x="24" y="177" xml:space="preserve">          .,:=*#*=;-%%-                -%%-:-==-;,.</text>
+<text x="24" y="190" xml:space="preserve">      ....,,;+*#+-;*%=                  =%*::;--;::,,,,...</text>
+<text x="24" y="203" xml:space="preserve">    .......:-+**+;-%#;                  ;#%-;---------;::,,.</text>
+<text x="24" y="216" xml:space="preserve">      ....,,,:;-==+%#;                  ;#%@%%##*++=-;;:,,..</text>
+<text x="24" y="229" xml:space="preserve">        ...,,::;;--*%===--;;:::::::;;;;;=%*;;;:::,,,....</text>
+<text x="24" y="242" xml:space="preserve">            ..,,,,,-%%-::::::::,,,,,,,.-%%-......</text>
+<text x="24" y="255" xml:space="preserve">            ...,,,..;#%+;            ;+%#;...,...</text>
+<text x="24" y="268" xml:space="preserve">              ...,...,=#%#=;:    :;=#%#=,.,,,,..</text>
+<text x="24" y="281" xml:space="preserve">               ........,;=*%%%%%%%%*=;,,,,,,,..</text>
+<text x="24" y="294" xml:space="preserve">                 ...........,,::,,.,,,::::,,..</text>
+<text x="24" y="307" xml:space="preserve">                   .....,,,,,,,,::::::::,,..</text>
+<text x="24" y="320" xml:space="preserve">                      ....,,,,,,:::,,,,...</text>
+<text x="24" y="333" xml:space="preserve">                          ............</text>
+<text x="24" y="346" xml:space="preserve">              -</text>
+</g>
+<g class="f" style="animation-delay:1.517s" fill="#d8cfc0" font-size="11">
+<text x="24" y="34" xml:space="preserve">;</text>
+<text x="24" y="47" xml:space="preserve">                           ;</text>
+<text x="24" y="60" xml:space="preserve">                                                      ;</text>
+<text x="24" y="86" xml:space="preserve">                       ......,,,,,,,,....</text>
+<text x="24" y="99" xml:space="preserve">                   ...,,,::::;;;------;::,..</text>
+<text x="24" y="112" xml:space="preserve">                ..,,::;;;;:::;;;--==++*+=-;:,.</text>
+<text x="24" y="125" xml:space="preserve">              ..,:;---;;:,,,,,::,,:;-=+*#*+=;:..</text>
+<text x="24" y="138" xml:space="preserve">             .,:;===-;:,;=*%%%%%%%%*=;;-+*#*+-;,.</text>
+<text x="24" y="151" xml:space="preserve">            .,;=+++-;,=#%#=;:    :;=#%#=:-+**+=;,.</text>
+<text x="24" y="164" xml:space="preserve">           .,;=**+=;;#%+;            ;+%#;;=+++-:,.</text>
+<text x="24" y="177" xml:space="preserve">          .,:=*#*=;-%%-                -%%-:-==-;,.</text>
+<text x="24" y="190" xml:space="preserve">      ....,,;+*#+-:*%=                  =%*::---;:,,,,,..</text>
+<text x="24" y="203" xml:space="preserve">     ......:-+**+;-%#;                  ;#%-;;;------;;::,,.</text>
+<text x="24" y="216" xml:space="preserve">      ....,,::;-=+*%#;                  ;#%%%%##*++=--;::,..</text>
+<text x="24" y="229" xml:space="preserve">        ...,,::;;--*%=---;;:::::::;;;---=%*-;;;:::,,,...</text>
+<text x="24" y="242" xml:space="preserve">            ..,,,.,-%%-::::::,,,,,,,...-%%-......</text>
+<text x="24" y="255" xml:space="preserve">             ..,,,..;#%+;            ;+%#;.......</text>
+<text x="24" y="268" xml:space="preserve">              .......,=#%#=;:    :;=#%#=,..,,...</text>
+<text x="24" y="281" xml:space="preserve">               ........,;=*%%%%%%%%*=;,,,,,,,..</text>
+<text x="24" y="294" xml:space="preserve">                 ...........,,::,,.,,,:::,,,..</text>
+<text x="24" y="307" xml:space="preserve">                   .....,,,,,,,,::::::::,,..</text>
+<text x="24" y="320" xml:space="preserve">                      ....,,,,,::::,,,,...</text>
+<text x="24" y="333" xml:space="preserve">                         .............</text>
+<text x="24" y="346" xml:space="preserve">              :</text>
+</g>
+<g class="f" style="animation-delay:1.633s" fill="#d8cfc0" font-size="11">
+<text x="24" y="34" xml:space="preserve">-</text>
+<text x="24" y="47" xml:space="preserve">                           -</text>
+<text x="24" y="60" xml:space="preserve">                                                      -</text>
+<text x="24" y="86" xml:space="preserve">                       ......,,,,,,,,...</text>
+<text x="24" y="99" xml:space="preserve">                   ...,,,:::::;;;;---;;:,,..</text>
+<text x="24" y="112" xml:space="preserve">                ..,,:;;;;;:::::;;--=++++=-;:,.</text>
+<text x="24" y="125" xml:space="preserve">              ..,:;----;::,,,,::,,:;-=+***+=;:,.</text>
+<text x="24" y="138" xml:space="preserve">             .,:-=++=;:,;=*%%%%%%%%*=;;-+*##+=;,.</text>
+<text x="24" y="151" xml:space="preserve">            .,;=+*+=;:=#%#=;:    :;=#%#=:-+***=;,.</text>
+<text x="24" y="164" xml:space="preserve">           .,;=*#*=;;#%+;            ;+%#;;=+*+-:,.</text>
+<text x="24" y="177" xml:space="preserve">          .,:=*#*=;-%%-                -%%-:-++=;,.</text>
+<text x="24" y="190" xml:space="preserve">      .....,;+*#+-:*%=                  =%*:;-=-;:,,,,,..</text>
+<text x="24" y="203" xml:space="preserve">     ......,;+**=;-%#;                  ;#%-;;--;---;;;::,,.</text>
+<text x="24" y="216" xml:space="preserve">      ....,,:;;-=+*%#;                  ;#%%%##**++=--;::,..</text>
+<text x="24" y="229" xml:space="preserve">       ....,,::;;--*%=--;;:::::::;;-----=%*--;;;:::,,...</text>
+<text x="24" y="242" xml:space="preserve">            ..,,,.,-%%-::::,,,,,,,,....-%%-......</text>
+<text x="24" y="255" xml:space="preserve">             ..,,...;#%+;            ;+%#;.......</text>
+<text x="24" y="268" xml:space="preserve">              .......,=#%#=;:    :;=#%#=,..,,...</text>
+<text x="24" y="281" xml:space="preserve">               ........,;=*%%%%%%%%*=;,.,,,,,..</text>
+<text x="24" y="294" xml:space="preserve">                 ...........,,::,,.,,,,:,,,...</text>
+<text x="24" y="307" xml:space="preserve">                   ....,,,,,,,,::::::::,,,..</text>
+<text x="24" y="320" xml:space="preserve">                      ...,,,,,:::::,,,,...</text>
+<text x="24" y="333" xml:space="preserve">                         .............</text>
+<text x="24" y="346" xml:space="preserve">              ;</text>
+</g>
+<g class="f" style="animation-delay:1.750s" fill="#d8cfc0" font-size="11">
+<text x="24" y="34" xml:space="preserve">:</text>
+<text x="24" y="47" xml:space="preserve">                           :</text>
+<text x="24" y="60" xml:space="preserve">                                                      :</text>
+<text x="24" y="86" xml:space="preserve">                       .......,,,,,,....</text>
+<text x="24" y="99" xml:space="preserve">                   ...,,:::::::;;;;;;;;:,,..</text>
+<text x="24" y="112" xml:space="preserve">                ..,::;;;;;;::::;;;-==+++=-;:,.</text>
+<text x="24" y="125" xml:space="preserve">              ..,:--==-;::,,,,::,,::;-+***+=;:,.</text>
+<text x="24" y="138" xml:space="preserve">             .,:-=++=-;,;=*%%%%%%%%*=;;-+*##+=;,.</text>
+<text x="24" y="151" xml:space="preserve">            .,;=***=;:=#%#=;:    :;=#%#=:-+*#*=;,.</text>
+<text x="24" y="164" xml:space="preserve">           .,;=*#*=;;#%+;            ;+%#;;=**+=;,.</text>
+<text x="24" y="177" xml:space="preserve">          .,:=*#*=;-%%-                -%%-;=++=;:..</text>
+<text x="24" y="190" xml:space="preserve">      .....,;=**+-:*%=                  =%*:;-==-:,,,,...</text>
+<text x="24" y="203" xml:space="preserve">      .....,;=**=;-%#;                  ;#%-:;--;;;;;;;::,,.</text>
+<text x="24" y="216" xml:space="preserve">      ...,,::;-==+*%#;                  ;#%###***++=--;::,..</text>
+<text x="24" y="229" xml:space="preserve">       ...,,,::;;--*%=-;;:::::::;;---====%*---;;;::,,,...</text>
+<text x="24" y="242" xml:space="preserve">            ..,,,,,-%%-,,,,,,,,,,,.....-%%-......</text>
+<text x="24" y="255" xml:space="preserve">             .......;#%+;            ;+%#;.......</text>
+<text x="24" y="268" xml:space="preserve">              .......,=#%#=;:    :;=#%#=,.......</text>
+<text x="24" y="281" xml:space="preserve">               ........,;=*%%%%%%%%*=;,.,,,,...</text>
+<text x="24" y="294" xml:space="preserve">                 .....,.....,,::,,.,,,,,,,,...</text>
+<text x="24" y="307" xml:space="preserve">                   ...,,,,,,,,:::::::::,,...</text>
+<text x="24" y="320" xml:space="preserve">                     ....,,,,::::::,,,,...</text>
+<text x="24" y="333" xml:space="preserve">                         .............</text>
+<text x="24" y="346" xml:space="preserve">              -</text>
+</g>
+<g class="f" style="animation-delay:1.867s" fill="#d8cfc0" font-size="11">
+<text x="24" y="34" xml:space="preserve">;</text>
+<text x="24" y="47" xml:space="preserve">                           ;</text>
+<text x="24" y="60" xml:space="preserve">                                                      ;</text>
+<text x="24" y="86" xml:space="preserve">                       .......,,,,,.....</text>
+<text x="24" y="99" xml:space="preserve">                   ..,,,::::::::;;;;;;::,,..</text>
+<text x="24" y="112" xml:space="preserve">                ..,:;;--;;;:::::;;--=====-;,,.</text>
+<text x="24" y="125" xml:space="preserve">              ..,;-===--;:,,,,::,,,:;-=+**+=;:,.</text>
+<text x="24" y="138" xml:space="preserve">             .,:-++++-;:;=*%%%%%%%%*=;:-=*#*+=;,.</text>
+<text x="24" y="151" xml:space="preserve">            .,;=***=-:=#%#=;:    :;=#%#=:-+*#*=;,.</text>
+<text x="24" y="164" xml:space="preserve">           .,;=*#*=;;#%+;            ;+%#;;=***=;,.</text>
+<text x="24" y="177" xml:space="preserve">          .,:-*#*=;-%%-                -%%-;=+*+-:..</text>
+<text x="24" y="190" xml:space="preserve">      .....,;=**+-:*%=                  =%*:;=+=-:,,,....</text>
+<text x="24" y="203" xml:space="preserve">      .....,;=++=;-%#;                  ;#%-:;==-;;;;;:::,,..</text>
+<text x="24" y="216" xml:space="preserve">     ....,,:;;-==+*%#;                  ;#%##***+++=--;::,,.</text>
+<text x="24" y="229" xml:space="preserve">       ...,,:::;;--*%=;;:::::::;;--======%*==--;;:::,,...</text>
+<text x="24" y="242" xml:space="preserve">            ...,,,,-%%-,,,,,,,,,.......-%%-.......</text>
+<text x="24" y="255" xml:space="preserve">             .......;#%+;            ;+%#;.......</text>
+<text x="24" y="268" xml:space="preserve">              .......,=#%#=;:    :;=#%#=,.......</text>
+<text x="24" y="281" xml:space="preserve">               ........,;=*%%%%%%%%*=;,.,,,,...</text>
+<text x="24" y="294" xml:space="preserve">                 ....,,,,...,,::,,.,,,,,,,,...</text>
+<text x="24" y="307" xml:space="preserve">                   ...,,,,,,:::::::::::,,...</text>
+<text x="24" y="320" xml:space="preserve">                     ....,,,,::::::,,,....</text>
+<text x="24" y="333" xml:space="preserve">                         .............</text>
+<text x="24" y="346" xml:space="preserve">              :</text>
+</g>
+<g class="f" style="animation-delay:1.983s" fill="#d8cfc0" font-size="11">
+<text x="24" y="34" xml:space="preserve">-</text>
+<text x="24" y="47" xml:space="preserve">                           -</text>
+<text x="24" y="60" xml:space="preserve">                                                      -</text>
+<text x="24" y="86" xml:space="preserve">                       ........,,.......</text>
+<text x="24" y="99" xml:space="preserve">                   ..,,::::::::::;;;;:::,...</text>
+<text x="24" y="112" xml:space="preserve">                ..,:;----;;;:::::;;--===-;:,..</text>
+<text x="24" y="125" xml:space="preserve">              ..,;-=++=-;:,,,,::,,,:;-=++++=;:..</text>
+<text x="24" y="138" xml:space="preserve">             .,;-+**+=;:;=*%%%%%%%%*=;:-=***+=;,.</text>
+<text x="24" y="151" xml:space="preserve">            .,;=*#*+-:=#%#=;:    :;=#%#=:-+*#*=;,.</text>
+<text x="24" y="164" xml:space="preserve">           .,;=*#*=;;#%+;            ;+%#;;=*#*=;,.</text>
+<text x="24" y="177" xml:space="preserve">          .,:-+#*=;-%%-                -%%-;=**+-:..</text>
+<text x="24" y="190" xml:space="preserve">       ....,;=**+-:*%=                  =%*:;=++-:,......</text>
+<text x="24" y="203" xml:space="preserve">      .....,;=++-;-%#;                  ;#%-:-==-:::::::,,,.</text>
+<text x="24" y="216" xml:space="preserve">     ...,,,:;;-=++*%#;                  ;#%****+++==--;;:,,.</text>
+<text x="24" y="229" xml:space="preserve">       ...,,:::;;;;*%=;::::::::;--==+++++%*===--;;::,,...</text>
+<text x="24" y="242" xml:space="preserve">            ...,..,-%%-,,,,,,,.........-%%-.......</text>
+<text x="24" y="255" xml:space="preserve">             .......;#%+;            ;+%#;.......</text>
+<text x="24" y="268" xml:space="preserve">              .......,=#%#=;:    :;=#%#=,.......</text>
+<text x="24" y="281" xml:space="preserve">               ........,;=*%%%%%%%%*=;,..,,....</text>
+<text x="24" y="294" xml:space="preserve">                 ...,,,,,,..,,::,,.,,,,,,,,..</text>
+<text x="24" y="307" xml:space="preserve">                   ...,,,,::::::::::::,,,...</text>
+<text x="24" y="320" xml:space="preserve">                     ...,,,,:::::::,,,...</text>
+<text x="24" y="333" xml:space="preserve">                         .............</text>
+<text x="24" y="346" xml:space="preserve">              ;</text>
+</g>
+<g class="f" style="animation-delay:2.100s" fill="#d8cfc0" font-size="11">
+<text x="24" y="34" xml:space="preserve">:</text>
+<text x="24" y="47" xml:space="preserve">                           :</text>
+<text x="24" y="60" xml:space="preserve">                                                      :</text>
+<text x="24" y="86" xml:space="preserve">                      ..................</text>
+<text x="24" y="99" xml:space="preserve">                  ...,,::::::::::::::::,,...</text>
+<text x="24" y="112" xml:space="preserve">                ..,:;-----;;;::::;;;-----;:,..</text>
+<text x="24" y="125" xml:space="preserve">              ..:;-+++=-;::,,,::,,,::;-=+++-;:..</text>
+<text x="24" y="138" xml:space="preserve">             .,;-+**+=;:;=*%%%%%%%%*=;:;=+**+-;,.</text>
+<text x="24" y="151" xml:space="preserve">            .,;=*#*+-:=#%#=;:    :;=#%#=:-+*#*=;,.</text>
+<text x="24" y="164" xml:space="preserve">           .,;=*#*=;;#%+;            ;+%#;;=*#*=;,.</text>
+<text x="24" y="177" xml:space="preserve">          ..:-+**=;-%%-                -%%-;=**+-:..</text>
+<text x="24" y="190" xml:space="preserve">       ;...,;=+*=-:*%=                  =%*;-=*+=;,......</text>
+<text x="24" y="203" xml:space="preserve">      .....,;-+=-;-%#;                  ;#%-:-=+-;::::::,,..</text>
+<text x="24" y="216" xml:space="preserve">     ...,,::;--=++*%#;                  ;#%++++++===--;::,,.</text>
+<text x="24" y="229" xml:space="preserve">      ....,,:::;;;;*%=::::,:::;;-==++++++%*+==--;;::,,,..</text>
+<text x="24" y="242" xml:space="preserve">            ......,-%%-,,,,,,..........-%%-.......</text>
+<text x="24" y="255" xml:space="preserve">             .......;#%+;            ;+%#;.......</text>
+<text x="24" y="268" xml:space="preserve">              .......,=#%#=;:    :;=#%#=,.......</text>
+<text x="24" y="281" xml:space="preserve">               ........,;=*%%%%%%%%*=;,........</text>
+<text x="24" y="294" xml:space="preserve">                 ...,,,,,,..,,::,,..,,,,,,...</text>
+<text x="24" y="307" xml:space="preserve">                  ...,,,,::::::::::::,,,,...</text>
+<text x="24" y="320" xml:space="preserve">                     ...,,,,::::::,,,,...</text>
+<text x="24" y="333" xml:space="preserve">                        ..............</text>
+<text x="24" y="346" xml:space="preserve">              -</text>
+</g>
+<g class="f" style="animation-delay:2.217s" fill="#d8cfc0" font-size="11">
+<text x="24" y="34" xml:space="preserve">;</text>
+<text x="24" y="47" xml:space="preserve">                           ;</text>
+<text x="24" y="60" xml:space="preserve">                                                      ;</text>
+<text x="24" y="86" xml:space="preserve">                      .......,,........</text>
+<text x="24" y="99" xml:space="preserve">                  ...,:::;;;;::::::::::,,..</text>
+<text x="24" y="112" xml:space="preserve">                ..,:;-===--;;:::::;;;----;:,..</text>
+<text x="24" y="125" xml:space="preserve">              ..:;=++++=-;:,,,::,,,,:;-=++=-;,..</text>
+<text x="24" y="138" xml:space="preserve">             .,;=+***=-:;=*%%%%%%%%*=;:;=+**+-;,.</text>
+<text x="24" y="151" xml:space="preserve">            .,;=*#*+-:=#%#=;:    :;=#%#=:-+*#*=;,.</text>
+<text x="24" y="164" xml:space="preserve">           .,;=*#*=;;#%+;            ;+%#;;=*#*=;,.</text>
+<text x="24" y="177" xml:space="preserve">          ..:-+**=;-%%-                -%%-;=*#+-:,.</text>
+<text x="24" y="190" xml:space="preserve">       -...,:-++=;:*%=                  =%*;-+**=;,......</text>
+<text x="24" y="203" xml:space="preserve">      .....,:-==---%#;                  ;#%-;-++=;:::::,,,..</text>
+<text x="24" y="216" xml:space="preserve">     ...,,::;--=+++%#;                  ;#%++++====---;::,,.</text>
+<text x="24" y="229" xml:space="preserve">      ...,,,:::;;;;*%=:::,,::;;-==++*****%*++==--;;::,,..</text>
+<text x="24" y="242" xml:space="preserve">            ......,-%%-,,,,............-%%-...,...</text>
+<text x="24" y="255" xml:space="preserve">             .......;#%+;            ;+%#;.......</text>
+<text x="24" y="268" xml:space="preserve">              .......,=#%#=;:    :;=#%#=,.......</text>
+<text x="24" y="281" xml:space="preserve">               ....,,..,;=*%%%%%%%%*=;,........</text>
+<text x="24" y="294" xml:space="preserve">                 ..,,,,,,,,.,,::,,..,,,,,,...</text>
+<text x="24" y="307" xml:space="preserve">                  ...,,,::::::::::::,,,,...</text>
+<text x="24" y="320" xml:space="preserve">                     ...,,,:::::::,,,,...</text>
+<text x="24" y="333" xml:space="preserve">                        .............</text>
+<text x="24" y="346" xml:space="preserve">              :</text>
+</g>
+<g class="f" style="animation-delay:2.333s" fill="#d8cfc0" font-size="11">
+<text x="24" y="34" xml:space="preserve">-</text>
+<text x="24" y="47" xml:space="preserve">                           -</text>
+<text x="24" y="60" xml:space="preserve">                                                      -</text>
+<text x="24" y="86" xml:space="preserve">                      .....,,,,,.......</text>
+<text x="24" y="99" xml:space="preserve">                  ..,,::;;;;;;::::::::,,,..</text>
+<text x="24" y="112" xml:space="preserve">                .,,;-=====--;;:::::;;;--;;:,..</text>
+<text x="24" y="125" xml:space="preserve">              .,:;=+**+=-;:,,,::,,,,:;--===-;,..</text>
+<text x="24" y="138" xml:space="preserve">             .,;=+*#*=-:;=*%%%%%%%%*=;:;-++++-:,.</text>
+<text x="24" y="151" xml:space="preserve">            .,;=*#*+-:=#%#=;:    :;=#%#=:-=***=;,.</text>
+<text x="24" y="164" xml:space="preserve">           .,;=***=;;#%+;            ;+%#;;=*#*=;,.</text>
+<text x="24" y="177" xml:space="preserve">          ..:-+*+=;-%%-                -%%-;=*#*-:,.</text>
+<text x="24" y="190" xml:space="preserve">       :...,:-=+=;:*%=                  +%*;-+**=;,......</text>
+<text x="24" y="203" xml:space="preserve">      ....,,:-==--=%#;                  ;#%-;=++=;,::,,,,,..</text>
+<text x="24" y="216" xml:space="preserve">    ...,,,:;;--==++%#;                  ;#%=======---;;::,,.</text>
+<text x="24" y="229" xml:space="preserve">      ...,,,:::;;;;*%=:,,,:::;--=++******%*++==--;;::,,..</text>
+<text x="24" y="242" xml:space="preserve">            .......-%%-,,..............-%%-..,,...</text>
+<text x="24" y="255" xml:space="preserve">             .......;#%+;            ;+%#;.......</text>
+<text x="24" y="268" xml:space="preserve">              .......,=#%#=;:    :;=#%#=,.......</text>
+<text x="24" y="281" xml:space="preserve">               ...,,,,.,;=*%%%%%%%%*=;,........</text>
+<text x="24" y="294" xml:space="preserve">                ...,,,,,,,,.,,::,,...,,,,....</text>
+<text x="24" y="307" xml:space="preserve">                  ...,,:::::::::::,,,,,,...</text>
+<text x="24" y="320" xml:space="preserve">                    ....,,,::::::,,,,....</text>
+<text x="24" y="333" xml:space="preserve">                        .............</text>
+<text x="24" y="346" xml:space="preserve">              ;</text>
+</g>
+<g class="f" style="animation-delay:2.450s" fill="#d8cfc0" font-size="11">
+<text x="24" y="34" xml:space="preserve">:</text>
+<text x="24" y="47" xml:space="preserve">                           :</text>
+<text x="24" y="60" xml:space="preserve">                                                      :</text>
+<text x="24" y="86" xml:space="preserve">                      ....,,,,,,.......</text>
+<text x="24" y="99" xml:space="preserve">                  ..,,:;;;;;;;;:::::::,,...</text>
+<text x="24" y="112" xml:space="preserve">                .,:;-=+++==-;;;::::;;;;;;::,..</text>
+<text x="24" y="125" xml:space="preserve">              .,:;=+***+-;::,,::,,,,::;-==--:,..</text>
+<text x="24" y="138" xml:space="preserve">             .,;=+##*+-;;=*%%%%%%%%*=;,;-=++=-:,.</text>
+<text x="24" y="151" xml:space="preserve">            .,;=*#*+-:=#%#=;:    :;=#%#=:;=***=;,.</text>
+<text x="24" y="164" xml:space="preserve">           .,;=+**=;;#%+;            ;+%#;;=*#*=;,.</text>
+<text x="24" y="177" xml:space="preserve">          ..:;=++=;-%%-                -%%-;=*#*=:,.</text>
+<text x="24" y="190" xml:space="preserve">       ; ..,:-==-;:*%=                  +%*--+**=;,.....</text>
+<text x="24" y="203" xml:space="preserve">      ....,,:;---==%#;                  ;#%-;=**=;,,,,,,,,..</text>
+<text x="24" y="216" xml:space="preserve">    ...,,::;;--===+%#;                  ;#%---------;;;::,,..</text>
+<text x="24" y="229" xml:space="preserve">      ...,,,:::::::*%=,,,,::;;-=++***#***%*++==--;;::,,..</text>
+<text x="24" y="242" xml:space="preserve">             ......-%%-................-%%-..,,,..</text>
+<text x="24" y="255" xml:space="preserve">             .......;#%+;            ;+%#;.......</text>
+<text x="24" y="268" xml:space="preserve">              .......,=#%#=;:    :;=#%#=,.......</text>
+<text x="24" y="281" xml:space="preserve">               ...,,,,.,;=*%%%%%%%%*=;,........</text>
+<text x="24" y="294" xml:space="preserve">                ...,,,,,,,,.,,::,,.....,.....</text>
+<text x="24" y="307" xml:space="preserve">                  ...,,:::::::::,,,,,,,,...</text>
+<text x="24" y="320" xml:space="preserve">                    ...,,,,::::::,,,,....</text>
+<text x="24" y="333" xml:space="preserve">                        .............</text>
+<text x="24" y="346" xml:space="preserve">              -</text>
+</g>
+<g class="f" style="animation-delay:2.567s" fill="#d8cfc0" font-size="11">
+<text x="24" y="34" xml:space="preserve">;</text>
+<text x="24" y="47" xml:space="preserve">                           ;</text>
+<text x="24" y="60" xml:space="preserve">                                                      ;</text>
+<text x="24" y="86" xml:space="preserve">                      ...,,,,,,,,......</text>
+<text x="24" y="99" xml:space="preserve">                  ..,,:;;---;;;;:::::,,,...</text>
+<text x="24" y="112" xml:space="preserve">                .,:;-=++++=--;;:::::;;;;;:,,..</text>
+<text x="24" y="125" xml:space="preserve">              .,:;=+***+=-;:,,::,,,,::;----;:,..</text>
+<text x="24" y="138" xml:space="preserve">             .,;=+##*+-;;=*%%%%%%%%*=;,:;=++=-:,.</text>
+<text x="24" y="151" xml:space="preserve">            .,;=***+-:=#%#=;:    :;=#%#=:;=+*+=;,.</text>
+<text x="24" y="164" xml:space="preserve">           .,:-+*+=;;#%+;            ;+%#;;=*#*=;,.</text>
+<text x="24" y="177" xml:space="preserve">           .,;=++-:-%%-                -%%-;=*#*=:,.</text>
+<text x="24" y="190" xml:space="preserve">       - ...:;-=-;:*%=                  *%*--+#*+;,.....</text>
+<text x="24" y="203" xml:space="preserve">     ....,,,:;---=+%#;                  ;#%=-=**+;,,,,,,,...</text>
+<text x="24" y="216" xml:space="preserve">    ...,,::;;--====%#;                  ;#%--------;;;;::,,.</text>
+<text x="24" y="229" xml:space="preserve">      ...,,,:::::::*%=,,,:::;-=++**#####*%*++===--;::,,..</text>
+<text x="24" y="242" xml:space="preserve">             ......-%%-..............,,-%%-..,,,..</text>
+<text x="24" y="255" xml:space="preserve">             .......;#%+;            ;+%#;...,,..</text>
+<text x="24" y="268" xml:space="preserve">              ...,,..,=#%#=;:    :;=#%#=,.......</text>
+<text x="24" y="281" xml:space="preserve">               ..,,,,,.,;=*%%%%%%%%*=;,........</text>
+<text x="24" y="294" xml:space="preserve">                ...,,,:,,,,.,,::,,...........</text>
+<text x="24" y="307" xml:space="preserve">                  ..,,,::::::::,,,,,,,,....</text>
+<text x="24" y="320" xml:space="preserve">                    ...,,,,:::::,,,,,...</text>
+<text x="24" y="333" xml:space="preserve">                        .............</text>
+<text x="24" y="346" xml:space="preserve">              :</text>
+</g>
+<g class="f" style="animation-delay:2.683s" fill="#d8cfc0" font-size="11">
+<text x="24" y="34" xml:space="preserve">-</text>
+<text x="24" y="47" xml:space="preserve">                           -</text>
+<text x="24" y="60" xml:space="preserve">                                                      -</text>
+<text x="24" y="86" xml:space="preserve">                     ....,,,,,,,,......</text>
+<text x="24" y="99" xml:space="preserve">                  ..,::;------;;;::::,,,...</text>
+<text x="24" y="112" xml:space="preserve">                .,:;-=+*++==--;;;:::;;;;::,,..</text>
+<text x="24" y="125" xml:space="preserve">              ..:;=+*#*+=-;:,,::,,,,,:;;---;:,..</text>
+<text x="24" y="138" xml:space="preserve">             .,;-+*#*+-;;=*%%%%%%%%*=;,:;-===;:,.</text>
+<text x="24" y="151" xml:space="preserve">            .,;=+**+-:=#%#=;:    :;=#%#=,;-+++=;,.</text>
+<text x="24" y="164" xml:space="preserve">           .,:-+++=;;#%+;            ;+%#;;=+**=;,.</text>
+<text x="24" y="177" xml:space="preserve">           .,;-==-:-%%-                -%%-;=*#*=:,.</text>
+<text x="24" y="190" xml:space="preserve">       : ...:;---::*%=                  *%*=-+#*+;,.....</text>
+<text x="24" y="203" xml:space="preserve">     ....,,::;;-==+%#;                  ;#%=-+**+-:,,,,,,...</text>
+<text x="24" y="216" xml:space="preserve">    ...,,::;;--====%#;                  ;#%-;;;;;;;;;;:::,,.</text>
+<text x="24" y="229" xml:space="preserve">      ...,,,:::::::*%=,,,::;-==+**######*%*++===--;;:,,..</text>
+<text x="24" y="242" xml:space="preserve">             ......-%%-...........,,,,,-%%-..,,,..</text>
+<text x="24" y="255" xml:space="preserve">             .......;#%+;            ;+%#;..,,,..</text>
+<text x="24" y="268" xml:space="preserve">              ...,,..,=#%#=;:    :;=#%#=,.......</text>
+<text x="24" y="281" xml:space="preserve">               ..,,,,,,,;=*%%%%%%%%*=;,........</text>
+<text x="24" y="294" xml:space="preserve">                ..,,,:::,,,.,,::,,...........</text>
+<text x="24" y="307" xml:space="preserve">                  ..,,::::::::,,,,,,,,.....</text>
+<text x="24" y="320" xml:space="preserve">                    ...,,,,::::,,,,,....</text>
+<text x="24" y="333" xml:space="preserve">                        .............</text>
+<text x="24" y="346" xml:space="preserve">              ;</text>
+</g>
+<g class="f" style="animation-delay:2.800s" fill="#d8cfc0" font-size="11">
+<text x="24" y="34" xml:space="preserve">:</text>
+<text x="24" y="47" xml:space="preserve">                           :</text>
+<text x="24" y="60" xml:space="preserve">                                                      :</text>
+<text x="24" y="86" xml:space="preserve">                     ....,,,,,,,,,.....</text>
+<text x="24" y="99" xml:space="preserve">                  ..,::;-------;;;:::,,,...</text>
+<text x="24" y="112" xml:space="preserve">                .,:;-++**++==-;;;;::;;;:::,...</text>
+<text x="24" y="125" xml:space="preserve">              ..:;=+*#*+=-;::,::,,,,,::;;-;;:,..</text>
+<text x="24" y="138" xml:space="preserve">             .,:-+*#*+-;;=*%%%%%%%%*=;,:;-==-;:,.</text>
+<text x="24" y="151" xml:space="preserve">            .,:-+**+-:=#%#=;:    :;=#%#=,;-=++-;,.</text>
+<text x="24" y="164" xml:space="preserve">           .,:-=++-;;#%+;            ;+%#;;-+*+=;,.</text>
+<text x="24" y="177" xml:space="preserve">           .,;-==-:-%%-                -%%-;=*#*=:,.</text>
+<text x="24" y="190" xml:space="preserve">       ;  ..,;--;::*%=                  *%*=-+#*+;,....</text>
+<text x="24" y="203" xml:space="preserve">     ...,,,::;--=++%#;                  ;#%+=+**+-:,,,,.....</text>
+<text x="24" y="216" xml:space="preserve">   ...,,,::;;------%#;                  ;#%-;;;;;;;;;:::,,..</text>
+<text x="24" y="229" xml:space="preserve">      ...,,,,::::::*%=,,,:;;-=+**#######*%*++===--;;::,..</text>
+<text x="24" y="242" xml:space="preserve">             ......-%%-..........,,,,,,-%%-,,,,,..</text>
+<text x="24" y="255" xml:space="preserve">             ...,...;#%+;            ;+%#;..,,,...</text>
+<text x="24" y="268" xml:space="preserve">              ..,,,,.,=#%#=;:    :;=#%#=,...,...</text>
+<text x="24" y="281" xml:space="preserve">               ..,,,,,,,;=*%%%%%%%%*=;,........</text>
+<text x="24" y="294" xml:space="preserve">                ..,,::::,,,.,,::,,...........</text>
+<text x="24" y="307" xml:space="preserve">                  ..,,::::::::,,,,,,,,.....</text>
+<text x="24" y="320" xml:space="preserve">                    ...,,,,:::,,,,,,....</text>
+<text x="24" y="333" xml:space="preserve">                        ............</text>
+<text x="24" y="346" xml:space="preserve">              -</text>
+</g>
+<g class="f" style="animation-delay:2.917s" fill="#d8cfc0" font-size="11">
+<text x="24" y="34" xml:space="preserve">;</text>
+<text x="24" y="47" xml:space="preserve">                           ;</text>
+<text x="24" y="60" xml:space="preserve">                                                      ;</text>
+<text x="24" y="86" xml:space="preserve">                     ...,,,,,,,,,,.....</text>
+<text x="24" y="99" xml:space="preserve">                  ..,:;;-====---;;:::,,....</text>
+<text x="24" y="112" xml:space="preserve">                .,:;-+****++=--;;;;;;;:::,,..</text>
+<text x="24" y="125" xml:space="preserve">              ..:;=+*#**=-;::,::,,,,,::;;;;::,.</text>
+<text x="24" y="138" xml:space="preserve">             .,:-+***+-;;=*%%%%%%%%*=;,:;;---;:,.</text>
+<text x="24" y="151" xml:space="preserve">            .,:-+*+=-:=#%#=;:    :;=#%#=,:-=+=-:,.</text>
+<text x="24" y="164" xml:space="preserve">           ..:;===-:;#%+;            ;+%#;:-+*+=;,.</text>
+<text x="24" y="177" xml:space="preserve">           .,:---;:-%%-                -%%-;=**+-:,.</text>
+<text x="24" y="190" xml:space="preserve">       -  ..,:;-;::*%=                  *%*==+#*+;,....</text>
+<text x="24" y="203" xml:space="preserve">    ....,,::;;-==+*%#;                  ;#%*=+*#+-:,,,......</text>
+<text x="24" y="216" xml:space="preserve">   ...,,,::;;------%#;                  ;#%-;;::::::::::,,..</text>
+<text x="24" y="229" xml:space="preserve">      ...,,,,,,,,,:*%=,,::;-=++*#######**%*++==---;;::,...</text>
+<text x="24" y="242" xml:space="preserve">            .......-%%-........,,,,,,,,-%%-,,,,,,.</text>
+<text x="24" y="255" xml:space="preserve">             ...,,..;#%+;            ;+%#;..,,,,..</text>
+<text x="24" y="268" xml:space="preserve">              ..,,,,.,=#%#=;:    :;=#%#=,..,,,...</text>
+<text x="24" y="281" xml:space="preserve">               ..,,,,,,,;=*%%%%%%%%*=;,........</text>
+<text x="24" y="294" xml:space="preserve">                ..,,::::,,,.,,::,,...........</text>
+<text x="24" y="307" xml:space="preserve">                  ..,,:::::::,,,,,,,,......</text>
+<text x="24" y="320" xml:space="preserve">                    ...,,,,,,,,,,,,.....</text>
+<text x="24" y="333" xml:space="preserve">                        ............</text>
+<text x="24" y="346" xml:space="preserve">              :</text>
+</g>
+<g class="f" style="animation-delay:3.033s" fill="#d8cfc0" font-size="11">
+<text x="24" y="34" xml:space="preserve">-</text>
+<text x="24" y="47" xml:space="preserve">                           -</text>
+<text x="24" y="60" xml:space="preserve">                                                      -</text>
+<text x="24" y="86" xml:space="preserve">                     ...,,,,::,,,,,....</text>
+<text x="24" y="99" xml:space="preserve">                  ..,:;--=====---;;::,,...</text>
+<text x="24" y="112" xml:space="preserve">                .,:;-+*****+==--;;;;;;:::,,..</text>
+<text x="24" y="125" xml:space="preserve">              ..,;=+*#**+=-;::::,,,,,::;;;;:,,.</text>
+<text x="24" y="138" xml:space="preserve">             .,:-+***+-;;=*%%%%%%%%*=;,,:;---;,..</text>
+<text x="24" y="151" xml:space="preserve">            .,:-=++=-:=#%#=;:    :;=#%#=,:;===-:,.</text>
+<text x="24" y="164" xml:space="preserve">           ..:;-==-:;#%+;            ;+%#;:-=++-;,.</text>
+<text x="24" y="177" xml:space="preserve">           .,:;--;:-%%-                -%%-;=+*+-:,.</text>
+<text x="24" y="190" xml:space="preserve">       : ...,:;;;::*%=                  *%*+=+**+;,....</text>
+<text x="24" y="203" xml:space="preserve">    ....,,::;;-==+*%#;                  ;#%*++*#+-:,,.......</text>
+<text x="24" y="216" xml:space="preserve">   ...,,:::;;;---;-%#;                  ;#%-:::::::::::,,,..</text>
+<text x="24" y="229" xml:space="preserve">      ...,,,,,,,,,:*%=,,:;;-=+*########**%*+===--;;::,,...</text>
+<text x="24" y="242" xml:space="preserve">            .......-%%-.......,,,,,,,,,-%%-,,,:,,..</text>
+<text x="24" y="255" xml:space="preserve">             ..,,,..;#%+;            ;+%#;..,,,,..</text>
+<text x="24" y="268" xml:space="preserve">              ..,,,,.,=#%#=;:    :;=#%#=,..,,,...</text>
+<text x="24" y="281" xml:space="preserve">              ...,,::,,,;=*%%%%%%%%*=;,........</text>
+<text x="24" y="294" xml:space="preserve">                ..,,::::,,,.,,::,,...........</text>
+<text x="24" y="307" xml:space="preserve">                 ...,,:::::::,,,,,,,.......</text>
+<text x="24" y="320" xml:space="preserve">                    ...,,,,,,,,,,,,.....</text>
+<text x="24" y="333" xml:space="preserve">                        ............</text>
+<text x="24" y="346" xml:space="preserve">              ;</text>
+</g>
+<g class="f" style="animation-delay:3.150s" fill="#d8cfc0" font-size="11">
+<text x="24" y="34" xml:space="preserve">:</text>
+<text x="24" y="47" xml:space="preserve">                           :</text>
+<text x="24" y="60" xml:space="preserve">                                                      :</text>
+<text x="24" y="73" xml:space="preserve">                            ...</text>
+<text x="24" y="86" xml:space="preserve">                     ...,,,:::::,,,....</text>
+<text x="24" y="99" xml:space="preserve">                  ..,:;--==+===--;;::,,...</text>
+<text x="24" y="112" xml:space="preserve">                ..:;-+**#**++==--;;;;;:::,,..</text>
+<text x="24" y="125" xml:space="preserve">              ..,;=+*#**+=-;::::,,,,,:::;;::,..</text>
+<text x="24" y="138" xml:space="preserve">             .,:-=+*+=-;;=*%%%%%%%%*=;,,:;;-;:,..</text>
+<text x="24" y="151" xml:space="preserve">            .,:;=++=;:=#%#=;:    :;=#%#=,:;-=-;:,.</text>
+<text x="24" y="164" xml:space="preserve">           ..,;-=-;:;#%+;            ;+%#;:;=+=-:,.</text>
+<text x="24" y="177" xml:space="preserve">           .,:;-;;,-%%-                -%%-:-+*+-:,.</text>
+<text x="24" y="190" xml:space="preserve">       ; ...,:;;:,:*%=                  *%*+=+**=;,,...</text>
+<text x="24" y="203" xml:space="preserve">    ...,,,:;;--=++*%#;                  ;#%#*+*#+-:,,......</text>
+<text x="24" y="216" xml:space="preserve">   ...,,:::;;;;;;;-%#;                  ;#%-:::::::::,,,,,..</text>
+<text x="24" y="229" xml:space="preserve">      ....,,,,,,,,:*%=,::;-=+**#######***%*===---;;::,,...</text>
+<text x="24" y="242" xml:space="preserve">            ...,,..-%%-......,,,,,,,:::-%%-,,,:,,..</text>
+<text x="24" y="255" xml:space="preserve">             ..,,,,.;#%+;            ;+%#;.,,,,,..</text>
+<text x="24" y="268" xml:space="preserve">             ..,,,,,,,=#%#=;:    :;=#%#=,..,,,,..</text>
+<text x="24" y="281" xml:space="preserve">              ..,,:::,,,;=*%%%%%%%%*=;,...,,...</text>
+<text x="24" y="294" xml:space="preserve">                ..,,::::,,,.,,::,,............</text>
+<text x="24" y="307" xml:space="preserve">                 ...,,::::::,,,,,,.........</text>
+<text x="24" y="320" xml:space="preserve">                    ...,,,,,,,,,,,......</text>
+<text x="24" y="333" xml:space="preserve">                        ...........</text>
+<text x="24" y="346" xml:space="preserve">              -</text>
+</g>
+<g class="f" style="animation-delay:3.267s" fill="#d8cfc0" font-size="11">
+<text x="24" y="34" xml:space="preserve">;</text>
+<text x="24" y="47" xml:space="preserve">                           ;</text>
+<text x="24" y="60" xml:space="preserve">                                                      ;</text>
+<text x="24" y="73" xml:space="preserve">                            ....</text>
+<text x="24" y="86" xml:space="preserve">                     ...,,,:::::,,,....</text>
+<text x="24" y="99" xml:space="preserve">                  ..,:;-==++++==--;;::,,..</text>
+<text x="24" y="112" xml:space="preserve">                ..,;-+**##**++==---;;;;::,,..</text>
+<text x="24" y="125" xml:space="preserve">              ..,;-+****+=-;::::,,,,::::;;::,..</text>
+<text x="24" y="138" xml:space="preserve">             ..:;=+++=-;;=*%%%%%%%%*=;,,:;;;;:,..</text>
+<text x="24" y="151" xml:space="preserve">            ..:;-==-;:=#%#=;:    :;=#%#=,:;---;:,.</text>
+<text x="24" y="164" xml:space="preserve">            .,:---;:;#%+;            ;+%#;:;===-:,.</text>
+<text x="24" y="177" xml:space="preserve">           .,:;;;:,-%%-                -%%-:-+++-:..</text>
+<text x="24" y="190" xml:space="preserve">       - ...,:;;:,:*%=                  *%*+++**=;,,...</text>
+<text x="24" y="203" xml:space="preserve">    ...,,::;;--=++*%#;                  ;#%%*+**+-:,,......</text>
+<text x="24" y="216" xml:space="preserve">   ...,,:::;;;;;;;-%#;                  ;#%-::::::,,,,,,,...</text>
+<text x="24" y="229" xml:space="preserve">      ....,,,,,,,,:*%=,:;--=+*#######***+%*==---;;;::,,...</text>
+<text x="24" y="242" xml:space="preserve">            ...,,..-%%-.....,,,,,,:::::-%%-,,:::,..</text>
+<text x="24" y="255" xml:space="preserve">             ..,,,,.;#%+;            ;+%#;.,,:,,..</text>
+<text x="24" y="268" xml:space="preserve">             ..,,,,,,,=#%#=;:    :;=#%#=,.,,,,,..</text>
+<text x="24" y="281" xml:space="preserve">              ..,,:::,,,;=*%%%%%%%%*=;,...,,,...</text>
+<text x="24" y="294" xml:space="preserve">                ..,:::::,,,.,,::,,............</text>
+<text x="24" y="307" xml:space="preserve">                 ...,,:::::,,,,,,..........</text>
+<text x="24" y="320" xml:space="preserve">                    ...,,,,,,,,,,.......</text>
+<text x="24" y="333" xml:space="preserve">                        ...........</text>
+<text x="24" y="346" xml:space="preserve">              :</text>
+</g>
+<g class="f" style="animation-delay:3.383s" fill="#d8cfc0" font-size="11">
+<text x="24" y="34" xml:space="preserve">-</text>
+<text x="24" y="47" xml:space="preserve">                           -</text>
+<text x="24" y="60" xml:space="preserve">                                                      -</text>
+<text x="24" y="73" xml:space="preserve">                           ......</text>
+<text x="24" y="86" xml:space="preserve">                     ...,,:::::::,,,...</text>
+<text x="24" y="99" xml:space="preserve">                  ..,:;-==+++++==--;::,,..</text>
+<text x="24" y="112" xml:space="preserve">                ..,;-=**##**++===---;;;::,,..</text>
+<text x="24" y="125" xml:space="preserve">              ..,:-+****+=-;::::,,,:::::;:::,..</text>
+<text x="24" y="138" xml:space="preserve">             ..:;-+++=-;;=*%%%%%%%%*=;,,::;;;:,..</text>
+<text x="24" y="151" xml:space="preserve">            ..,;-==-;:=#%#=;:    :;=#%#=,,:;--;:,.</text>
+<text x="24" y="164" xml:space="preserve">            .,:;--;:;#%+;            ;+%#;,;-==;:,.</text>
+<text x="24" y="177" xml:space="preserve">           ..,:;;:,-%%-                -%%-:-=+=-:..</text>
+<text x="24" y="190" xml:space="preserve">       :....,::;:,:*%=                  *%*++=*+=;:,....</text>
+<text x="24" y="203" xml:space="preserve">    ...,,::;;--=++*%#;                  ;#%%#***+-:,,,.....</text>
+<text x="24" y="216" xml:space="preserve">   ...,,,::::;;;::-%#;                  ;#%-::::,,,,,,,,,...</text>
+<text x="24" y="229" xml:space="preserve">      .....,,,,,,,:*%=::;-=+**######***++%*=---;;;:::,,..</text>
+<text x="24" y="242" xml:space="preserve">            ..,,,..-%%-.....,,,,:::::::-%%-,,:::,..</text>
+<text x="24" y="255" xml:space="preserve">            ..,,,,,.;#%+;            ;+%#;.,,:,,..</text>
+<text x="24" y="268" xml:space="preserve">             ..,,::,,,=#%#=;:    :;=#%#=,.,,,,,..</text>
+<text x="24" y="281" xml:space="preserve">              ..,,:::,,,;=*%%%%%%%%*=;,..,,,,...</text>
+<text x="24" y="294" xml:space="preserve">                ..,:::::,,,.,,::,,............</text>
+<text x="24" y="307" xml:space="preserve">                 ...,,:::::,,,,,...........</text>
+<text x="24" y="320" xml:space="preserve">                    ...,,,,,,,,,........</text>
+<text x="24" y="333" xml:space="preserve">                        ..........</text>
+<text x="24" y="346" xml:space="preserve">              ;</text>
+</g>
+<g class="f" style="animation-delay:3.500s" fill="#d8cfc0" font-size="11">
+<text x="24" y="34" xml:space="preserve">:</text>
+<text x="24" y="47" xml:space="preserve">                           :</text>
+<text x="24" y="60" xml:space="preserve">                                                      :</text>
+<text x="24" y="73" xml:space="preserve">                           ......</text>
+<text x="24" y="86" xml:space="preserve">                     ...,,:::::::,,,...</text>
+<text x="24" y="99" xml:space="preserve">                  ..,:;-==++++++==-;;:,,..</text>
+<text x="24" y="112" xml:space="preserve">                ..,:-=+*###**++===---;;::,,..</text>
+<text x="24" y="125" xml:space="preserve">               .,:-=+**++=-;;::::::::::;;::,,..</text>
+<text x="24" y="138" xml:space="preserve">             ..,;-=+==-;;=*%%%%%%%%*=;,,::;;::,..</text>
+<text x="24" y="151" xml:space="preserve">            ..,:----;:=#%#=;:    :;=#%#=,,:;;;:,..</text>
+<text x="24" y="164" xml:space="preserve">            .,:;;;:,;#%+;            ;+%#;,;---;:,.</text>
+<text x="24" y="177" xml:space="preserve">           ..,:;;:,-%%-                -%%-:;===;:..</text>
+<text x="24" y="190" xml:space="preserve">       ;....,::::::*%=                  *%*++=++=;:,,...</text>
+<text x="24" y="203" xml:space="preserve">   ...,,,::;;--==+*%#;                  ;#%%#***+;::,,.....</text>
+<text x="24" y="216" xml:space="preserve">   ...,,,:::::::::-%#;                  ;#%-::::,,,,,,,,....</text>
+<text x="24" y="229" xml:space="preserve">      ........,,..:*%=:;-==+*######***++=%*---;;;;:::,,..</text>
+<text x="24" y="242" xml:space="preserve">            ..,,,,.-%%-....,,,,::::::::-%%-,,:::,..</text>
+<text x="24" y="255" xml:space="preserve">            ..,,,,,.;#%+;            ;+%#;.,,::,..</text>
+<text x="24" y="268" xml:space="preserve">             ..,,::,,,=#%#=;:    :;=#%#=,.,,,,,..</text>
+<text x="24" y="281" xml:space="preserve">              ..,,:::,,,;=*%%%%%%%%*=;,..,,,,...</text>
+<text x="24" y="294" xml:space="preserve">               ...,:::::,,..,,::,,......,,....</text>
+<text x="24" y="307" xml:space="preserve">                 ...,,::::,,,,,.............</text>
+<text x="24" y="320" xml:space="preserve">                    ....,,,,,,,.........</text>
+<text x="24" y="333" xml:space="preserve">                        ..........</text>
+<text x="24" y="346" xml:space="preserve">              -</text>
+</g>
+<g class="f" style="animation-delay:3.617s" fill="#d8cfc0" font-size="11">
+<text x="24" y="34" xml:space="preserve">;</text>
+<text x="24" y="47" xml:space="preserve">                           ;</text>
+<text x="24" y="60" xml:space="preserve">                                                      ;</text>
+<text x="24" y="73" xml:space="preserve">                           .......</text>
+<text x="24" y="86" xml:space="preserve">                     ...,,::::::::,,...</text>
+<text x="24" y="99" xml:space="preserve">                  ..,:;-==++**+++=--;::,...</text>
+<text x="24" y="112" xml:space="preserve">                ..,:-=+*###**+++====--;;:,,..</text>
+<text x="24" y="125" xml:space="preserve">               .,:;=+**++=-;;:::::::::;;;::,,..</text>
+<text x="24" y="138" xml:space="preserve">             ..,:-===-;:;=*%%%%%%%%*=;,,::;;:,,.</text>
+<text x="24" y="151" xml:space="preserve">            ..,:;--;:,=#%#=;:    :;=#%#=,,:;;;:,..</text>
+<text x="24" y="164" xml:space="preserve">            .,:;;;:,;#%+;            ;+%#;,:;--;:..</text>
+<text x="24" y="177" xml:space="preserve">           ..,:;::,-%%-                -%%-:;-=-;,.</text>
+<text x="24" y="190" xml:space="preserve">       -....,::::::*%=                  +%*++=++-;:,,...</text>
+<text x="24" y="203" xml:space="preserve">   ...,,,::;;--==++%#;                  ;#%@%#**=-;:,,....</text>
+<text x="24" y="216" xml:space="preserve">   ...,,,:::::::::-%#;                  ;#%-;:::,,,,,,......</text>
+<text x="24" y="229" xml:space="preserve">      ........,,,.:*%=:;-=+**#####***++==%*--;;;;:::,,,..</text>
+<text x="24" y="242" xml:space="preserve">            ..,,,,.-%%-...,,,,:::::::::-%%-,,:::,..</text>
+<text x="24" y="255" xml:space="preserve">            ..,,:,,.;#%+;            ;+%#;.,:::,..</text>
+<text x="24" y="268" xml:space="preserve">             ..,:::,,,=#%#=;:    :;=#%#=,.,,:,,..</text>
+<text x="24" y="281" xml:space="preserve">              ..,::::,,,;=*%%%%%%%%*=;,..,,,,,..</text>
+<text x="24" y="294" xml:space="preserve">               ..,,:::::,,..,,::,,.....,,,,...</text>
+<text x="24" y="307" xml:space="preserve">                 ...,,:::,,,,,..............</text>
+<text x="24" y="320" xml:space="preserve">                    ....,,,,,,..........</text>
+<text x="24" y="333" xml:space="preserve">                         .........</text>
+<text x="24" y="346" xml:space="preserve">              :</text>
+</g>
+<g class="f" style="animation-delay:3.733s" fill="#d8cfc0" font-size="11">
+<text x="24" y="34" xml:space="preserve">-</text>
+<text x="24" y="47" xml:space="preserve">                           -</text>
+<text x="24" y="60" xml:space="preserve">                                                      -</text>
+<text x="24" y="73" xml:space="preserve">                           .......</text>
+<text x="24" y="86" xml:space="preserve">                     ...,,::::::::,,,...</text>
+<text x="24" y="99" xml:space="preserve">                  ..,,:;-=++***++==-;;:,...</text>
+<text x="24" y="112" xml:space="preserve">                ..,:;=+**##***++++===--;:,,..</text>
+<text x="24" y="125" xml:space="preserve">               .,:;-++++==-;;::::::::;;;;;:,,..</text>
+<text x="24" y="138" xml:space="preserve">             ..,:;-==-;:;=*%%%%%%%%*=;,,::;::,,.</text>
+<text x="24" y="151" xml:space="preserve">             .,:;;;;:,=#%#=;:    :;=#%#=,,:;;;:,..</text>
+<text x="24" y="164" xml:space="preserve">            .,::;;:,;#%+;            ;+%#;,:;-;:,..</text>
+<text x="24" y="177" xml:space="preserve">           ..,:;::,-%%-                -%%-,;-=-;,.</text>
+<text x="24" y="190" xml:space="preserve">       :....,:;;::;*%=                  +%*++===-;::,...</text>
+<text x="24" y="203" xml:space="preserve">   ...,,,::;;--==++%#;                  ;#%@%#*+=-;::,,...</text>
+<text x="24" y="216" xml:space="preserve">   ...,,,,::::::,,-%#;                  ;#%-;;:::,,,,,......</text>
+<text x="24" y="229" xml:space="preserve">      .......,,,,.:*%=;-==+*######**++===%*;;;;::::,,,,..</text>
+<text x="24" y="242" xml:space="preserve">            ..,,,,.-%%-..,,,,::::::::::-%%-,,:::,..</text>
+<text x="24" y="255" xml:space="preserve">            ..,,::,.;#%+;            ;+%#;.,:::,..</text>
+<text x="24" y="268" xml:space="preserve">             ..,:::,,,=#%#=;:    :;=#%#=,.,:::,..</text>
+<text x="24" y="281" xml:space="preserve">              ..,::::,,,;=*%%%%%%%%*=;,.,,,,,,..</text>
+<text x="24" y="294" xml:space="preserve">               ..,,::::,,,..,,::,,.....,,,,...</text>
+<text x="24" y="307" xml:space="preserve">                 ...,,,:,,,,,...............</text>
+<text x="24" y="320" xml:space="preserve">                    ....,,,,,...........</text>
+<text x="24" y="333" xml:space="preserve">                         ........</text>
+<text x="24" y="346" xml:space="preserve">              ;</text>
+</g>
+<g class="f" style="animation-delay:3.850s" fill="#d8cfc0" font-size="11">
+<text x="24" y="34" xml:space="preserve">:</text>
+<text x="24" y="47" xml:space="preserve">                           :</text>
+<text x="24" y="60" xml:space="preserve">                                                      :</text>
+<text x="24" y="73" xml:space="preserve">                           .......</text>
+<text x="24" y="86" xml:space="preserve">                     ...,,:::;;;:::,,...</text>
+<text x="24" y="99" xml:space="preserve">                  ..,,:;-=++****++=--;:,,..</text>
+<text x="24" y="112" xml:space="preserve">                ..,:;-+********++++===-;::,..</text>
+<text x="24" y="125" xml:space="preserve">               .,:;-=+++=--;;::::::;;;;;;;:,,..</text>
+<text x="24" y="138" xml:space="preserve">              .,:;----;:;=*%%%%%%%%*=;,,::;::,,.</text>
+<text x="24" y="151" xml:space="preserve">             .,:;;;;:,=#%#=;:    :;=#%#=,,::;::,..</text>
+<text x="24" y="164" xml:space="preserve">            .,::;::,;#%+;            ;+%#;,:;;;:,..</text>
+<text x="24" y="177" xml:space="preserve">           ..,:;::,-%%-                -%%-,;---:,.</text>
+<text x="24" y="190" xml:space="preserve">       ....,,:;;:;;*%=                  =%*++===-;::,,..</text>
+<text x="24" y="203" xml:space="preserve">   ...,,:::;;---==+%#;                  ;#%@%##*=--;:,,...</text>
+<text x="24" y="216" xml:space="preserve">   ...,,,,,,,,,,,,-%#;                  ;#%--;;::,,,,......</text>
+<text x="24" y="229" xml:space="preserve">      .......,,,,,:*%=;-=+**#####**++==-=%*;;;:::::,,,...</text>
+<text x="24" y="242" xml:space="preserve">            .,,:,,.-%%-..,,,::::::;;;;:-%%-,,:::,..</text>
+<text x="24" y="255" xml:space="preserve">            ..,:::,.;#%+;            ;+%#;.,:::,..</text>
+<text x="24" y="268" xml:space="preserve">             ..,:::,,,=#%#=;:    :;=#%#=,,,:::,..</text>
+<text x="24" y="281" xml:space="preserve">              ..,::::,,,;=*%%%%%%%%*=;,.,,,,,,..</text>
+<text x="24" y="294" xml:space="preserve">               ...,::::,,,..,,::,,.....,,,,,..</text>
+<text x="24" y="307" xml:space="preserve">                 ...,,,,,,,,,...............</text>
+<text x="24" y="320" xml:space="preserve">                    ......,,.............</text>
+<text x="24" y="333" xml:space="preserve">                          .......</text>
+<text x="24" y="346" xml:space="preserve">              -</text>
+</g>
+<g class="f" style="animation-delay:3.967s" fill="#d8cfc0" font-size="11">
+<text x="24" y="34" xml:space="preserve">;</text>
+<text x="24" y="47" xml:space="preserve">                           ;</text>
+<text x="24" y="60" xml:space="preserve">                                                      ;</text>
+<text x="24" y="73" xml:space="preserve">                           .......</text>
+<text x="24" y="86" xml:space="preserve">                      ..,,:::;;;:::,,...</text>
+<text x="24" y="99" xml:space="preserve">                   ..,:;-=++*****++=-;:,,..</text>
+<text x="24" y="112" xml:space="preserve">                 .,:;-=+********+++++=--;:,..</text>
+<text x="24" y="125" xml:space="preserve">               ..,;-=====--;;::::::;;;---;::,..</text>
+<text x="24" y="138" xml:space="preserve">              .,:;;--;;:;=*%%%%%%%%*=;,::;;::,..</text>
+<text x="24" y="151" xml:space="preserve">             .,::;;::,=#%#=;:    :;=#%#=,,::;::,.</text>
+<text x="24" y="164" xml:space="preserve">            .,::;::,;#%+;            ;+%#;,:;;;:,.</text>
+<text x="24" y="177" xml:space="preserve">           ..,:;::,-%%-                -%%-,:;-;:,.</text>
+<text x="24" y="190" xml:space="preserve">       ....,,:;;:;;*%=                  =%*++===-;;:,,...</text>
+<text x="24" y="203" xml:space="preserve">   ...,,:::;;---===%#;                  ;#%@%%#*+=-;::,,...</text>
+<text x="24" y="216" xml:space="preserve">   ...,,,,,,,,,,,,-%#;                  ;#%=--;;::,,,......</text>
+<text x="24" y="229" xml:space="preserve">      .......,,,,,:*%=-==+**####**++==--=%*;:::::,,,,,...</text>
+<text x="24" y="242" xml:space="preserve">            .,,::,.-%%-.,,,,::::;;;;;;:-%%-,,:::,..</text>
+<text x="24" y="255" xml:space="preserve">            ..,:::,.;#%+;            ;+%#;.,:::,..</text>
+<text x="24" y="268" xml:space="preserve">             ..,:::,,,=#%#=;:    :;=#%#=,,,:::,..</text>
+<text x="24" y="281" xml:space="preserve">              ..,::::,,,;=*%%%%%%%%*=;,.,,::,,..</text>
+<text x="24" y="294" xml:space="preserve">               ...,,:::,,...,,::,,....,,,,,,..</text>
+<text x="24" y="307" xml:space="preserve">                 ...,,,,,,,,.........,,,....</text>
+<text x="24" y="320" xml:space="preserve">                    .....................</text>
+<text x="24" y="333" xml:space="preserve">                          .......</text>
+<text x="24" y="346" xml:space="preserve">              :</text>
+</g>
+<g class="f" style="animation-delay:4.083s" fill="#d8cfc0" font-size="11">
+<text x="24" y="34" xml:space="preserve">-</text>
+<text x="24" y="47" xml:space="preserve">                           -</text>
+<text x="24" y="60" xml:space="preserve">                                                      -</text>
+<text x="24" y="73" xml:space="preserve">                           ........</text>
+<text x="24" y="86" xml:space="preserve">                      ..,,:::;;;:::,,...</text>
+<text x="24" y="99" xml:space="preserve">                   ..,:;-=++*****++=-;::,..</text>
+<text x="24" y="112" xml:space="preserve">                 .,:;-=++*********++++=-;:,..</text>
+<text x="24" y="125" xml:space="preserve">               ..,:;-===--;;;:::::;;;----;;:,..</text>
+<text x="24" y="138" xml:space="preserve">              .,,:;;;;::;=*%%%%%%%%*=;,::;;;:,..</text>
+<text x="24" y="151" xml:space="preserve">             .,::;;:,,=#%#=;:    :;=#%#=,,::;::,.</text>
+<text x="24" y="164" xml:space="preserve">            .,::;::,;#%+;            ;+%#;,::;;:,.</text>
+<text x="24" y="177" xml:space="preserve">           .,::;::,-%%-                -%%-,:;;;:,.</text>
+<text x="24" y="190" xml:space="preserve">       ...,,,:;;;;;*%=                  =%*=====-;;::,...</text>
+<text x="24" y="203" xml:space="preserve">   ...,,:::;;;----=%#;                  ;#%@%%#*+=-;;:,,...</text>
+<text x="24" y="216" xml:space="preserve">   ....,,,,,,,,,,,-%#;                  ;#%==-;;::,,,......</text>
+<text x="24" y="229" xml:space="preserve">       ......,,,,,:*%=-=++*###***+==---;=%*:::::,,,,,....</text>
+<text x="24" y="242" xml:space="preserve">            .,,::,.-%%-,,,,::::;;;;;;;:-%%-,,:::,..</text>
+<text x="24" y="255" xml:space="preserve">            ..,:::,.;#%+;            ;+%#;.,:::,..</text>
+<text x="24" y="268" xml:space="preserve">             ..,:::,,,=#%#=;:    :;=#%#=,,,:::,..</text>
+<text x="24" y="281" xml:space="preserve">              ..,::::,,,;=*%%%%%%%%*=;,.,,::,,..</text>
+<text x="24" y="294" xml:space="preserve">               ...,,::,,,...,,::,,....,,,,,,..</text>
+<text x="24" y="307" xml:space="preserve">                 ...,,,,,,,.........,,,,,...</text>
+<text x="24" y="320" xml:space="preserve">                    .....................</text>
+<text x="24" y="333" xml:space="preserve">                           ......</text>
+<text x="24" y="346" xml:space="preserve">              ;</text>
+</g>
+<text x="473.2" y="42" font-size="13" font-weight="bold"><tspan fill="#b8956a">Ashira-senthal</tspan><tspan fill="#7d7566">@</tspan><tspan fill="#b8956a">github</tspan></text>
+<text x="473.2" y="58" font-size="13" fill="#7d7566">---------------------</text>
+<text x="473.2" y="82" font-size="13"><tspan fill="#b8956a" font-weight="bold">OS</tspan><tspan fill="#7d7566">: </tspan><tspan fill="#d8cfc0">Human 1.0 (Ludhiana, IN)</tspan></text>
+<text x="473.2" y="102" font-size="13"><tspan fill="#b8956a" font-weight="bold">Host</tspan><tspan fill="#7d7566">: </tspan><tspan fill="#d8cfc0">github.com/Ashira-senthal</tspan></text>
+<text x="473.2" y="122" font-size="13"><tspan fill="#b8956a" font-weight="bold">Kernel</tspan><tspan fill="#7d7566">: </tspan><tspan fill="#d8cfc0">curiosity 6.x</tspan></text>
+<text x="473.2" y="142" font-size="13"><tspan fill="#b8956a" font-weight="bold">Shell</tspan><tspan fill="#7d7566">: </tspan><tspan fill="#d8cfc0">zsh</tspan></text>
+<text x="473.2" y="162" font-size="13"><tspan fill="#b8956a" font-weight="bold">Editor</tspan><tspan fill="#7d7566">: </tspan><tspan fill="#d8cfc0">neovim / vscode</tspan></text>
+<text x="473.2" y="182" font-size="13"><tspan fill="#b8956a" font-weight="bold">Languages</tspan><tspan fill="#7d7566">: </tspan><tspan fill="#d8cfc0">python, js, c++</tspan></text>
+<text x="473.2" y="202" font-size="13"><tspan fill="#b8956a" font-weight="bold">Uptime</tspan><tspan fill="#7d7566">: </tspan><tspan fill="#d8cfc0">since forever, mostly at night</tspan></text>
+<text x="473.2" y="222" font-size="13"><tspan fill="#b8956a" font-weight="bold">Packages</tspan><tspan fill="#7d7566">: </tspan><tspan fill="#d8cfc0">too many (npm, pip)</tspan></text>
+<text x="473.2" y="242" font-size="13"><tspan fill="#b8956a" font-weight="bold">Mood</tspan><tspan fill="#7d7566">: </tspan><tspan fill="#d8cfc0">compiling</tspan></text>
+<rect x="473.2" y="272" width="26" height="14" fill="#3a352e"/>
+<rect x="499.2" y="272" width="26" height="14" fill="#5a5246"/>
+<rect x="525.2" y="272" width="26" height="14" fill="#7d7566"/>
+<rect x="551.2" y="272" width="26" height="14" fill="#a89f8f"/>
+<rect x="577.2" y="272" width="26" height="14" fill="#b8956a"/>
+<rect x="603.2" y="272" width="26" height="14" fill="#d8cfc0"/>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTphMTcyMGJlOC1kMmUxLTRiOTktOWZkMy0yYTVhOWM3MjNjNTMAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaLsPLXuSJzkJ6+0gU0CYpa4AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo5N2QwM2UzZC1iNDA4LTQ1MzEtOGU3MC0yNzRlZjMzNDJmMDRscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNolV0kOUpuY0rga5LA6Z8AcgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg6JySCRm3mXyBF3tNicXYR0zeGEDZQ7KorUztxMD5CmmkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaMVLtff84Ji2YMPybFwWBUIAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRKAAAAAAAAAAAAAGRoYXNoWCD/u0SeZanBNFmeMUwFYRnoaJJUh09N490XV8Bt8Ezg/GRuYW1lbmp1bWJmIG1hbmlmZXN0amV4Y2x1c2lvbnOBomVzdGFydBoAAVr/Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmExNzIwYmU4LWQyZTEtNGI5OS05ZmQzLTJhNWE5YzcyM2M1My9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmU1YWUxYjQxLTM0ZTktNDdhYi1iMWY5LWM0YjQ5MzNhZmRhOXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDonJIJGbeZfIEXe02JxdhHTN4YQNlDsqitTO3EwPkKaaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggH35ECcxGpImI18XozGh70GYZ047lDGvQG4gRuOlVS8eiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggCxiWqi7eBTVrr9TTf2WmdxP8dAeVbgJ4q+Wx6Oq+E3p0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQImGZzsVS4ovQ0vXa9eFw5zoHVEhw/FNErr+3FLOJcB+TH0nXf/Ow/YpBYVhDd/yWunmBX8lr0o2rdT/SATl+qE=</c2pa:manifest></metadata></svg>
