@@ -9,8 +9,8 @@
 ```text
 $ cat about.txt
   building things, breaking them, learning why.
-  currently orbiting: <what you are working on>
-  ask me about: <topics>
+  currently orbiting: RALEK M2A, a storefront layer for AI shopping agents
+  ask me about: flask apis, nlp intent classification, razorpay, optimization algos
 ```
 
 &nbsp;
@@ -44,11 +44,8 @@ $ cat about.txt
 
 <div align="center">
 
-<a href="https://github.com/Ashira-senthal/REPO_ONE"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Ashira-senthal&repo=REPO_ONE&bg_color=14120f&title_color=d8cfc0&text_color=a89f8f&icon_color=b8956a&border_color=3a352e&hide_border=false" /></a>
-<a href="https://github.com/Ashira-senthal/REPO_TWO"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Ashira-senthal&repo=REPO_TWO&bg_color=14120f&title_color=d8cfc0&text_color=a89f8f&icon_color=b8956a&border_color=3a352e&hide_border=false" /></a>
-
-<a href="https://github.com/Ashira-senthal/REPO_THREE"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Ashira-senthal&repo=REPO_THREE&bg_color=14120f&title_color=d8cfc0&text_color=a89f8f&icon_color=b8956a&border_color=3a352e&hide_border=false" /></a>
-<a href="https://github.com/Ashira-senthal/REPO_FOUR"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Ashira-senthal&repo=REPO_FOUR&bg_color=14120f&title_color=d8cfc0&text_color=a89f8f&icon_color=b8956a&border_color=3a352e&hide_border=false" /></a>
+<a href="https://github.com/Ashira-senthal/RALEK"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Ashira-senthal&repo=RALEK&bg_color=14120f&title_color=d8cfc0&text_color=a89f8f&icon_color=b8956a&border_color=3a352e&hide_border=false" /></a>
+<a href="https://github.com/Ashira-senthal/Gray-wolf-optimization"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Ashira-senthal&repo=Gray-wolf-optimization&bg_color=14120f&title_color=d8cfc0&text_color=a89f8f&icon_color=b8956a&border_color=3a352e&hide_border=false" /></a>
 
 </div>
 
@@ -56,11 +53,14 @@ $ cat about.txt
 
 ```text
 ┌───────────────┬──────────────────────────────────────────┐
-│ languages     │ python · javascript · c++ · bash         │
-│ web           │ html · css · react · node                │
-│ tools         │ git · linux · docker · vscode · neovim   │
-│ data / db     │ sql · mongodb · pandas                   │
-│ learning      │ <what you're picking up now>             │
+│ languages     │ python · html · css · javascript         │
+│ backend       │ flask · gunicorn · rest apis · .env cfg  │
+│ ml / nlp      │ scikit-learn · tf-idf · logistic reg ·   │
+│               │ nlpaug · tiktoken                        │
+│ payments      │ razorpay python sdk                      │
+│ frontend      │ gsap · chart.js                          │
+│ research      │ metaheuristics (grey wolf optimizer)     │
+│ deploy        │ render · heroku (procfile) · git         │
 └───────────────┴──────────────────────────────────────────┘
 ```
 
