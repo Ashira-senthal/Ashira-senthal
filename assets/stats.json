@@ -5,7 +5,7 @@
  "langs": [
   [
    "Python",
-   942558
+   953497
   ],
   [
    "Jupyter Notebook",
@@ -16,17 +16,17 @@
    58475
   ],
   [
-   "HTML",
-   28775
+   "Shell",
+   33414
   ],
   [
-   "Shell",
-   14282
+   "HTML",
+   28775
   ]
  ],
  "meta": {
   "Ashira-senthal": {
-   "lang": "Python",
+   "lang": "Shell",
    "stars": 1,
    "forks": 0
   },
